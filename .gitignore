@@ -1,0 +1,178 @@
+# =============================================================================
+# PhotoMate 根 .gitignore
+# 目标：构建产物、本机配置、签名密钥、运行时隐私数据均不入库
+# =============================================================================
+
+# ----- 密钥 / 证书 / 环境变量（最高优先级）-----
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets/
+**/credentials.json
+**/service-account*.json
+**/google-services.json
+**/GoogleService-Info.plist
+**/*.jks
+**/*.keystore
+**/key.properties
+!**/key.properties.example
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.mobileprovision
+**/*.snk
+**/id_rsa
+**/id_rsa.pub
+**/id_ed25519
+**/id_ed25519.pub
+*.secret
+*.secrets
+
+# ----- 本机 SDK / 路径配置 -----
+**/local.properties
+**/Local.properties
+
+# ----- 构建与分发产物 -----
+dist/
+**/dist/
+dist-electron/
+**/dist-electron/
+release/
+**/release/
+release-build/
+**/release-build/
+build/
+**/build/
+out/
+**/out/
+coverage/
+**/coverage/
+*.lcov
+coverage.out
+
+# 安装包 / 可执行文件
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.exe
+*.msi
+*.msix
+*.appx
+*.deb
+*.rpm
+*.AppImage
+
+# 混淆 / 崩溃还原符号（勿公开）
+**/symbols/
+app.*.symbols
+app.*.map.json
+**/mapping/
+**/mapping.txt
+**/seeds.txt
+**/unused.txt
+**/resources.txt
+
+# ----- Node / Electron -----
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ----- Flutter / Dart -----
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+mobile/.packages
+mobile/pubspec.lock
+
+# ----- Android -----
+**/.gradle/
+**/.kotlin/
+**/captures/
+**/gradle-app.setting
+*.iml
+*.hprof
+
+# ----- Go -----
+desktop-go/PhotoMate
+desktop-go/PhotoMate.exe
+desktop-go/*.exe
+*.test
+vendor/
+
+# ----- 桌面端运行时数据（工作目录旁，含用户路径）-----
+desktop-go/config.json
+desktop-go/*.db
+desktop-go/*.db-journal
+desktop-go/*.db-wal
+desktop-go/*.db-shm
+desktop-go/data/
+desktop-go/logs/
+desktop-go/*.log
+**/syncindex.db
+**/.photomate_resume.json
+.photomate_resume.json
+
+# ----- IDE / 编辑器 -----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# Cursor：忽略缓存与会话，保留可共享规则
+.cursor/cache/
+.cursor/chats/
+.cursor/logs/
+.cursor/*.db
+.cursor/workspace.json
+.cursorGrowth/
+!.cursor/rules/
+!.cursor/rules/*.mdc
+
+# ----- OS -----
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ----- 日志与临时文件 -----
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+*.pid
+*.seed
+.cache/
+tmp/
+temp/
+*.stackdump
+
+# ----- 测试 / 杂项 -----
+.nyc_output/
+.turbo/
+.vercel/
+.firebase/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3

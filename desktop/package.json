@@ -1,0 +1,66 @@
+{
+  "name": "photomate-desktop",
+  "version": "1.0.0",
+  "description": "影伴 PhotoMate - PC桌面端",
+  "main": "dist-electron/main.js",
+  "author": "PhotoMate",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build && electron-builder",
+    "build:win": "node scripts/electron-build-win.mjs",
+    "build:win:direct": "vue-tsc --noEmit && vite build && electron-builder --win",
+    "build:mac": "vue-tsc --noEmit && vite build && electron-builder --mac",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "test:integration": "node ../scripts/test-protocol.mjs"
+  },
+  "dependencies": {
+    "pinia": "^2.1.7",
+    "qrcode": "^1.5.4",
+    "vue": "^3.4.27"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "vite-plugin-electron": "^0.28.7",
+    "vite-plugin-electron-renderer": "^0.14.5",
+    "vue-tsc": "^2.0.19"
+  },
+  "build": {
+    "appId": "com.photomate.desktop",
+    "productName": "影伴 PhotoMate",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "signAndEditExecutable": false
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "identity": null
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerLanguages": [
+        "zh_CN"
+      ],
+      "language": "2052"
+    }
+  }
+}

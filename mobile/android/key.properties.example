@@ -1,0 +1,6 @@
+# 复制为 key.properties 并填写真实值（key.properties / *.jks 已在 .gitignore 中）
+# storeFile 相对路径相对于 android/ 目录
+storePassword=your-store-password
+keyPassword=your-key-password
+keyAlias=photomate
+storeFile=photomate-release.jks

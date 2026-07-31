@@ -1,0 +1,15 @@
+# Dart / pub
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+doc/api/
+
+# IDE
+.idea/
+*.iml
+
+# Misc
+*.log
+.DS_Store

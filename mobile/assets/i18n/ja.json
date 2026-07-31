@@ -1,0 +1,554 @@
+{
+  "app.name": {
+    "other": "PhotoMate"
+  },
+  "app.subtitle_line1": {
+    "other": "赤ちゃんの写真を\n安全にパソコンへ"
+  },
+  "app.tagline": {
+    "other": "同じWiFiで自動接続 · ケーブルでも転送 · 100%原画質"
+  },
+  "label.language": {
+    "other": "言語"
+  },
+  "setting.force_retransfer": {
+    "other": "強制再転送して上書き"
+  },
+  "setting.force_retransfer_hint": {
+    "other": "オンにすると PC 側の秒传設定を無視し、強制再アップロードして上書きします。オフの場合は PC 設定に従います（既定：転送済みで削除済みでも再送しない）。"
+  },
+  "lang.system": {
+    "other": "システムに合わせる"
+  },
+  "lang.en": {
+    "other": "English"
+  },
+  "lang.zh_Hans": {
+    "other": "简体中文"
+  },
+  "lang.zh_Hant": {
+    "other": "繁體中文"
+  },
+  "lang.es": {
+    "other": "Español"
+  },
+  "lang.ja": {
+    "other": "日本語"
+  },
+  "device.phone_default": {
+    "other": "マイフォン"
+  },
+  "device.pc_label": {
+    "other": "PC: {{.Name}}"
+  },
+  "device.pc_usb": {
+    "other": "PC (USB)"
+  },
+  "status.disconnected": {
+    "other": "未接続"
+  },
+  "status.disconnected_hint": {
+    "other": "スマホとPCが同じWiFiに接続されているか確認してください"
+  },
+  "status.discovering": {
+    "other": "PCを探しています..."
+  },
+  "status.discovering_hint": {
+    "other": "自動検索中です。しばらくお待ちください"
+  },
+  "status.connected": {
+    "other": "接続済み"
+  },
+  "status.connected_hint": {
+    "other": "転送を開始できます"
+  },
+  "status.transferring": {
+    "other": "転送中"
+  },
+  "status.transferring_hint": {
+    "other": "アプリを閉じないでください"
+  },
+  "status.usb_connected": {
+    "other": "USB接続済み"
+  },
+  "status.usb_connected_hint": {
+    "other": "有線転送モード"
+  },
+  "btn.transfer_log": {
+    "other": "転送ログ"
+  },
+  "btn.select_media": {
+    "other": "写真と動画を選択"
+  },
+  "btn.one_tap_transfer": {
+    "other": "一括転送"
+  },
+  "btn.one_tap_transfer_count": {
+    "other": "一括転送 ({{.Count}} 件)"
+  },
+  "home.empty_album": {
+    "other": "アルバムにまだ写真がありません"
+  },
+  "home.recent_files": {
+    "other": "最近の {{.Count}} 件"
+  },
+  "home.loading_album": {
+    "other": "アルバムを読み込み中…"
+  },
+  "home.view_all": {
+    "other": "すべて表示"
+  },
+  "home.incremental_dir": {
+    "other": "差分バックアップフォルダ"
+  },
+  "home.pick_album": {
+    "other": "アルバムを選択してください"
+  },
+  "home.album_scan_only": {
+    "other": "{{.Count}} 件 · このフォルダのみスキャン"
+  },
+  "home.incremental_backup": {
+    "other": "差分バックアップ（新しい写真のみ）"
+  },
+  "home.resume_title": {
+    "other": "未完了のアップロードを検出（{{.Count}} 件）"
+  },
+  "home.resume_hint": {
+    "other": "「アップロード再開」をタップして手動で再開してください。自動再開によるフリーズを避けられます"
+  },
+  "home.resuming": {
+    "other": "再開中..."
+  },
+  "home.resume": {
+    "other": "アップロード再開"
+  },
+  "home.discard": {
+    "other": "破棄"
+  },
+  "gallery.title": {
+    "other": "転送するファイルを選択"
+  },
+  "gallery.select_all": {
+    "other": "フォルダ内をすべて選択"
+  },
+  "gallery.deselect_all": {
+    "other": "選択解除"
+  },
+  "gallery.no_albums": {
+    "other": "アルバムが見つかりません。写真の権限を確認してください"
+  },
+  "gallery.loading_latest": {
+    "other": "最新の写真を読み込み中…"
+  },
+  "gallery.selected_all": {
+    "other": "フォルダ内すべて {{.Count}} 件 · {{.Size}}"
+  },
+  "gallery.selected": {
+    "other": "{{.Count}} 件選択 · {{.Size}}"
+  },
+  "gallery.start_transfer": {
+    "other": "転送開始"
+  },
+  "gallery.filter_all": {
+    "other": "すべて"
+  },
+  "gallery.filter_photo": {
+    "other": "写真"
+  },
+  "gallery.filter_video": {
+    "other": "動画"
+  },
+  "gallery.loading_album": {
+    "other": "「{{.Name}}」の写真を読み込み中…"
+  },
+  "gallery.loaded_scroll": {
+    "other": "「{{.Name}}」{{.Count}} 件読み込み済み · 下にスクロールで古い写真を読み込み"
+  },
+  "gallery.loaded_hint": {
+    "other": "{{.Count}} 件読み込み済み · 下にスクロールで古い写真を読み込み"
+  },
+  "gallery.loaded_complete": {
+    "other": "「{{.Name}}」{{.Count}} 件読み込み済み · 新しい順"
+  },
+  "gallery.load_more_hint": {
+    "other": "下にスクロールして古い写真を読み込む"
+  },
+  "media.select_day": {
+    "other": "この日をすべて選択"
+  },
+  "media.deselect_day": {
+    "other": "この日の選択解除"
+  },
+  "album.pick_title": {
+    "other": "アルバムを選択"
+  },
+  "album.pick_hint": {
+    "other": "リストはシステムのアルバムAPIから動的に取得されます。機種によりフォルダ名と件数が異なる場合があります"
+  },
+  "album.items": {
+    "other": "{{.Count}} 件"
+  },
+  "album.items_of_total": {
+    "other": "{{.Count}} 件 · 全 {{.Total}} アルバム"
+  },
+  "album.pick_folder": {
+    "other": "転送するフォルダをタップして選択"
+  },
+  "album.cat_all": {
+    "other": "すべての写真"
+  },
+  "album.cat_all_sub": {
+    "other": "システムの「すべての写真」仮想アルバム"
+  },
+  "album.cat_system": {
+    "other": "システムアルバム"
+  },
+  "album.cat_system_sub": {
+    "other": "カメラ、スクリーンショット、ダウンロードなど"
+  },
+  "album.cat_app": {
+    "other": "アプリのアルバム"
+  },
+  "album.cat_app_sub": {
+    "other": "WeChat、QQ などアプリが保存したメディア"
+  },
+  "album.cat_other": {
+    "other": "その他のアルバム"
+  },
+  "album.cat_other_sub": {
+    "other": "その他システムが認識したアルバム"
+  },
+  "album.all_photos": {
+    "other": "すべての写真"
+  },
+  "album.all_include": {
+    "other": "端末内のすべての写真と動画を含む"
+  },
+  "album.media_from_app": {
+    "other": "アプリが保存したメディア"
+  },
+  "album.system_album": {
+    "other": "システムアルバム"
+  },
+  "date.today": {
+    "other": "今日"
+  },
+  "date.yesterday": {
+    "other": "昨日"
+  },
+  "date.ymd_pattern": {
+    "other": "yyyy年M月d日"
+  },
+  "transfer.scanning": {
+    "other": "差分バックアップをスキャン中"
+  },
+  "transfer.pending_count": {
+    "other": "転送待ち {{.Count}}"
+  },
+  "transfer.comparing": {
+    "other": "バックアップ済みファイルと照合中..."
+  },
+  "transfer.current": {
+    "other": "現在: {{.Name}}"
+  },
+  "transfer.scan_progress": {
+    "other": "進捗 {{.Checked}} / {{.Total}}"
+  },
+  "transfer.preparing": {
+    "other": "転送を準備中..."
+  },
+  "transfer.verifying": {
+    "other": "ファイルを検証中です。しばらくお待ちください..."
+  },
+  "transfer.prepared": {
+    "other": "準備完了 {{.Checked}} / {{.Total}} 件"
+  },
+  "transfer.files_total": {
+    "other": "全 {{.Total}} 件"
+  },
+  "transfer.failed": {
+    "other": "転送失敗"
+  },
+  "transfer.retry": {
+    "other": "アップロード再試行"
+  },
+  "transfer.paused": {
+    "other": "一時停止"
+  },
+  "transfer.reconnecting": {
+    "other": "PCの再接続を待っています…"
+  },
+  "transfer.backing_up": {
+    "other": "バックアップ中..."
+  },
+  "transfer.files_progress": {
+    "other": "ファイル {{.Done}} / {{.Total}}"
+  },
+  "transfer.uploading": {
+    "other": "アップロード中: {{.Name}}"
+  },
+  "transfer.archive_dir": {
+    "other": "PC保存先: {{.Path}}"
+  },
+  "transfer.last_saved": {
+    "other": "最新保存: {{.Path}}"
+  },
+  "transfer.recent_backed": {
+    "other": "最近バックアップ済み"
+  },
+  "transfer.pause": {
+    "other": "一時停止"
+  },
+  "transfer.resume": {
+    "other": "再開"
+  },
+  "transfer.cancel": {
+    "other": "キャンセル"
+  },
+  "transfer.view_log": {
+    "other": "ログを表示"
+  },
+  "transfer.copy": {
+    "other": "コピー"
+  },
+  "transfer.copy_log": {
+    "other": "ログをコピー"
+  },
+  "transfer.copied": {
+    "other": "転送ログをクリップボードにコピーしました"
+  },
+  "transfer.no_log": {
+    "other": "コピーできるログがありません"
+  },
+  "transfer.cancel_title": {
+    "other": "転送をキャンセル"
+  },
+  "transfer.cancel_body": {
+    "other": "この転送をキャンセルしますか？\nPC側の未完了 .part ファイルは削除されます。完了済みのバックアップには影響しません。"
+  },
+  "transfer.continue": {
+    "other": "転送を続行"
+  },
+  "transfer.cancel_confirm": {
+    "other": "転送をキャンセル"
+  },
+  "log.title": {
+    "other": "転送ログ"
+  },
+  "log.refresh": {
+    "other": "更新"
+  },
+  "log.copy_all": {
+    "other": "すべてコピー"
+  },
+  "log.clear": {
+    "other": "クリア"
+  },
+  "log.clear_title": {
+    "other": "ログをクリア"
+  },
+  "log.clear_body": {
+    "other": "転送ログをクリアしますか？この操作は元に戻せません。"
+  },
+  "log.cancel": {
+    "other": "キャンセル"
+  },
+  "log.cleared": {
+    "other": "ログをクリアしました"
+  },
+  "log.empty": {
+    "other": "転送ログはまだありません"
+  },
+  "log.copied_lines": {
+    "other": "{{.Count}} 行のログをコピーしました"
+  },
+  "size.calc_on_transfer": {
+    "other": "転送時に計算"
+  },
+  "size.pending": {
+    "other": "計算待ち"
+  },
+  "notif.channel_name": {
+    "other": "転送通知"
+  },
+  "notif.channel_desc": {
+    "other": "写真・動画の転送進捗"
+  },
+  "scan.no_album": {
+    "other": "スキャン可能なアルバムが見つかりません。先に差分バックアップフォルダを選択してください"
+  },
+  "scan.pick_first": {
+    "other": "先に差分バックアップフォルダを選択してください"
+  },
+  "scan.scanning_named": {
+    "other": "「{{.Name}}」をスキャン中..."
+  },
+  "scan.scanning": {
+    "other": "スキャン中…"
+  },
+  "scan.progress_pending": {
+    "other": "「{{.Name}}」をスキャン中… 転送待ち {{.Pending}} 枚 ({{.Checked}}/{{.Total}})"
+  },
+  "scan.quick": {
+    "other": "クイックチェック…"
+  },
+  "scan.quick_done": {
+    "other": "「{{.Name}}」クイックチェック完了 ({{.Pending}})"
+  },
+  "scan.done_phase": {
+    "other": "スキャン完了…"
+  },
+  "scan.done_photos": {
+    "other": "「{{.Name}}」新しい写真のスキャン完了 · 転送待ち {{.Pending}} 枚"
+  },
+  "scan.found": {
+    "other": "「{{.Name}}」転送待ち {{.Pending}} 枚 · ({{.Checked}}/{{.Total}})"
+  },
+  "scan.ready": {
+    "other": "「{{.Name}}」スキャン完了、{{.Pending}} 件の転送を準備中..."
+  },
+  "scan.finished": {
+    "other": "「{{.Name}}」スキャン完了"
+  },
+  "scan.all_backed": {
+    "other": "「{{.Name}}」はすべてバックアップ済み、転送不要"
+  },
+  "prep.connecting": {
+    "other": "準備中 0 / {{.Count}}..."
+  },
+  "prep.start_connect": {
+    "other": "PCに接続中…"
+  },
+  "err.no_readable": {
+    "other": "読み取れるファイルがありません。権限を確認して再試行してください"
+  },
+  "err.prep_fail": {
+    "other": "準備失敗：ファイルを読み取れません"
+  },
+  "err.connect_fail": {
+    "other": "PCに接続できません。同じWiFiまたはUSBデバッグが有効か確認してください"
+  },
+  "err.connect_fail_v2": {
+    "other": "PC v2 サービスに接続できません。PhotoMate PC版が起動しているか確認してください（同じWiFiまたはUSBデバッグ承認済み）"
+  },
+  "err.transfer_fail": {
+    "other": "転送失敗: {{.Error}}"
+  },
+  "err.pc_no_confirm": {
+    "other": "PCが保存を確認しませんでした。バックアップを再試行してください"
+  },
+  "err.already_on_pc": {
+    "other": "PCに既にバックアップ済み、再転送は不要です"
+  },
+  "err.resume_fail": {
+    "other": "再開失敗：PCに接続できません"
+  },
+  "err.resume_gone": {
+    "other": "再開失敗：アップロード対象のファイルが存在しません"
+  },
+  "err.all_backed": {
+    "other": "すべてバックアップ済み、転送不要"
+  },
+  "err.no_files": {
+    "other": "アップロードするファイルがありません（権限不足またはファイル削除の可能性）"
+  },
+  "transfer.resuming": {
+    "other": "アップロード再開中..."
+  },
+  "transfer.reconnect_wait": {
+    "other": "PCが切断されました。再接続を待っています…"
+  },
+  "transfer.reconnect_wait_sec": {
+    "other": "PCの再接続を待っています…（{{.Seconds}}s）"
+  },
+  "transfer.reconnected": {
+    "other": "再接続しました。転送を再開します…"
+  },
+  "common.cancel": {
+    "other": "キャンセル"
+  },
+  "common.ok": {
+    "other": "OK"
+  },
+  "btn.log": {
+    "other": "転送ログ"
+  },
+  "btn.refresh": {
+    "other": "更新"
+  },
+  "btn.close": {
+    "other": "閉じる"
+  },
+  "btn.got_it": {
+    "other": "OK"
+  },
+  "settings.title": {
+    "other": "設定"
+  },
+  "settings.section_transfer": {
+    "other": "転送"
+  },
+  "settings.section_general": {
+    "other": "一般"
+  },
+  "settings.section_about": {
+    "other": "情報"
+  },
+  "settings.about_photomate": {
+    "other": "影伴について"
+  },
+  "settings.about_author": {
+    "other": "作者について"
+  },
+  "settings.check_update": {
+    "other": "アップデートを確認"
+  },
+  "settings.check_update_sub": {
+    "other": "GitHub で最新版を確認"
+  },
+  "settings.check_update_hint": {
+    "other": "現在のバージョン {{.Version}}。開いたページで更新を確認してください。"
+  },
+  "settings.oss_licenses": {
+    "other": "オープンソースライセンス"
+  },
+  "settings.oss_licenses_sub": {
+    "other": "サードパーティのライセンスを表示"
+  },
+  "settings.version": {
+    "other": "バージョン {{.Version}}"
+  },
+  "settings.version_loading": {
+    "other": "バージョン取得中…"
+  },
+  "settings.open_link_failed": {
+    "other": "リンクを開けませんでした"
+  },
+  "settings.email_copied": {
+    "other": "メールアドレスをコピーしました"
+  },
+  "about.photomate_intro": {
+    "other": "影伴（PhotoMate）はローカル写真・動画バックアップツールです。スマホの原画を安全に PC へ——クラウド不要・非圧縮。"
+  },
+  "about.photomate_features": {
+    "other": "• 同一 Wi-Fi で自動接続、Android は USB にも対応\n• ワンタップ増分バックアップ\n• 再開転送、原画を年月フォルダへ\n• ローカル転送 · クラウド不要 · 原画質"
+  },
+  "about.photomate_legalese": {
+    "other": "Copyright (c) 2026 coolwasp"
+  },
+  "about.oss_summary": {
+    "other": "影伴は Flutter などのオープンソースで構築されています。「オープンソースライセンス」から第三者ライセンス一覧を確認できます。"
+  },
+  "about.author_body": {
+    "other": "coolwasp は私のオンラインアカウント兼オープンソースブランドです。\n\ncoolwasp オープンソース一式を維持しており、影伴 PhotoMate などデジタル資産の制作・管理ツールを含みます。\n\n受託開発・技術相談・協業はお気軽にご連絡ください。"
+  },
+  "about.github_org": {
+    "other": "GitHub Organization"
+  },
+  "about.homepage": {
+    "other": "個人サイト"
+  },
+  "about.contact": {
+    "other": "ビジネス・協業"
+  }
+}

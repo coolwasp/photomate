@@ -1,0 +1,554 @@
+{
+  "app.name": {
+    "other": "影伴"
+  },
+  "app.subtitle_line1": {
+    "other": "把宝宝照片\n安全传到电脑"
+  },
+  "app.tagline": {
+    "other": "同WiFi自动连接 · 插线也能传 · 百分百原画质"
+  },
+  "label.language": {
+    "other": "语言"
+  },
+  "setting.force_retransfer": {
+    "other": "强制再次传输并覆盖"
+  },
+  "setting.force_retransfer_hint": {
+    "other": "开启后无视电脑端秒传设置，强制重新上传并覆盖电脑上的同名文件。关闭则按电脑端设置（默认：已传过且本地删除的也不再传）。"
+  },
+  "lang.system": {
+    "other": "跟随系统"
+  },
+  "lang.en": {
+    "other": "English"
+  },
+  "lang.zh_Hans": {
+    "other": "简体中文"
+  },
+  "lang.zh_Hant": {
+    "other": "繁體中文"
+  },
+  "lang.es": {
+    "other": "Español"
+  },
+  "lang.ja": {
+    "other": "日本語"
+  },
+  "device.phone_default": {
+    "other": "我的手机"
+  },
+  "device.pc_label": {
+    "other": "电脑: {{.Name}}"
+  },
+  "device.pc_usb": {
+    "other": "电脑 (USB)"
+  },
+  "status.disconnected": {
+    "other": "未连接"
+  },
+  "status.disconnected_hint": {
+    "other": "请确保手机和电脑在同一WiFi"
+  },
+  "status.discovering": {
+    "other": "正在寻找电脑..."
+  },
+  "status.discovering_hint": {
+    "other": "自动搜索中，请稍等"
+  },
+  "status.connected": {
+    "other": "已连接"
+  },
+  "status.connected_hint": {
+    "other": "可以开始传输啦"
+  },
+  "status.transferring": {
+    "other": "传输中"
+  },
+  "status.transferring_hint": {
+    "other": "请勿关闭应用"
+  },
+  "status.usb_connected": {
+    "other": "有线已连接"
+  },
+  "status.usb_connected_hint": {
+    "other": "数据线传输模式"
+  },
+  "btn.transfer_log": {
+    "other": "传输日志"
+  },
+  "btn.select_media": {
+    "other": "选择照片和视频"
+  },
+  "btn.one_tap_transfer": {
+    "other": "一键传输"
+  },
+  "btn.one_tap_transfer_count": {
+    "other": "一键传输 ({{.Count}} 个)"
+  },
+  "home.empty_album": {
+    "other": "相册里还没有照片哦"
+  },
+  "home.recent_files": {
+    "other": "最近 {{.Count}} 个文件"
+  },
+  "home.loading_album": {
+    "other": "正在加载相册…"
+  },
+  "home.view_all": {
+    "other": "查看全部"
+  },
+  "home.incremental_dir": {
+    "other": "增量备份目录"
+  },
+  "home.pick_album": {
+    "other": "请选择相册"
+  },
+  "home.album_scan_only": {
+    "other": "{{.Count}} 项 · 仅扫描此目录"
+  },
+  "home.incremental_backup": {
+    "other": "一键增量备份（只传新照片）"
+  },
+  "home.resume_title": {
+    "other": "检测到未完成的上传（{{.Count}} 个文件）"
+  },
+  "home.resume_hint": {
+    "other": "请点击「继续上传」手动恢复，避免自动续传导致卡死"
+  },
+  "home.resuming": {
+    "other": "恢复中..."
+  },
+  "home.resume": {
+    "other": "继续上传"
+  },
+  "home.discard": {
+    "other": "放弃"
+  },
+  "gallery.title": {
+    "other": "选择要传输的文件"
+  },
+  "gallery.select_all": {
+    "other": "全选文件夹"
+  },
+  "gallery.deselect_all": {
+    "other": "取消全选"
+  },
+  "gallery.no_albums": {
+    "other": "没有找到相册，请检查照片权限"
+  },
+  "gallery.loading_latest": {
+    "other": "正在加载最新照片…"
+  },
+  "gallery.selected_all": {
+    "other": "已选文件夹全部 {{.Count}} 个 · {{.Size}}"
+  },
+  "gallery.selected": {
+    "other": "已选 {{.Count}} 个 · {{.Size}}"
+  },
+  "gallery.start_transfer": {
+    "other": "开始传输"
+  },
+  "gallery.filter_all": {
+    "other": "全部"
+  },
+  "gallery.filter_photo": {
+    "other": "照片"
+  },
+  "gallery.filter_video": {
+    "other": "视频"
+  },
+  "gallery.loading_album": {
+    "other": "正在加载「{{.Name}}」中的照片…"
+  },
+  "gallery.loaded_scroll": {
+    "other": "「{{.Name}}」已加载 {{.Count}} 项 · 继续下滑加载更早照片"
+  },
+  "gallery.loaded_hint": {
+    "other": "已加载 {{.Count}} 项 · 下滑加载更早照片"
+  },
+  "gallery.loaded_complete": {
+    "other": "「{{.Name}}」已加载 {{.Count}} 项 · 按日期新→旧"
+  },
+  "gallery.load_more_hint": {
+    "other": "继续下滑加载更早的照片"
+  },
+  "media.select_day": {
+    "other": "全选本日"
+  },
+  "media.deselect_day": {
+    "other": "取消本日"
+  },
+  "album.pick_title": {
+    "other": "选择相册"
+  },
+  "album.pick_hint": {
+    "other": "列表由系统相册 API 动态读取，各机型文件夹名称与数量可能不同"
+  },
+  "album.items": {
+    "other": "{{.Count}} 项"
+  },
+  "album.items_of_total": {
+    "other": "{{.Count}} 项 · 共 {{.Total}} 个相册"
+  },
+  "album.pick_folder": {
+    "other": "点击选择要传输的文件夹"
+  },
+  "album.cat_all": {
+    "other": "全部照片"
+  },
+  "album.cat_all_sub": {
+    "other": "系统汇总的「所有照片」虚拟相册"
+  },
+  "album.cat_system": {
+    "other": "系统相册"
+  },
+  "album.cat_system_sub": {
+    "other": "相机、截图、下载等"
+  },
+  "album.cat_app": {
+    "other": "应用相册"
+  },
+  "album.cat_app_sub": {
+    "other": "微信、QQ 等应用保存的媒体"
+  },
+  "album.cat_other": {
+    "other": "其他相册"
+  },
+  "album.cat_other_sub": {
+    "other": "其余系统识别的相册"
+  },
+  "album.all_photos": {
+    "other": "全部照片"
+  },
+  "album.all_include": {
+    "other": "包含手机内所有照片与视频"
+  },
+  "album.media_from_app": {
+    "other": "应用保存的媒体"
+  },
+  "album.system_album": {
+    "other": "系统相册"
+  },
+  "date.today": {
+    "other": "今天"
+  },
+  "date.yesterday": {
+    "other": "昨天"
+  },
+  "date.ymd_pattern": {
+    "other": "yyyy年M月d日"
+  },
+  "transfer.scanning": {
+    "other": "增量备份扫描中"
+  },
+  "transfer.pending_count": {
+    "other": "待传 {{.Count}}"
+  },
+  "transfer.comparing": {
+    "other": "正在比对已备份文件..."
+  },
+  "transfer.current": {
+    "other": "当前: {{.Name}}"
+  },
+  "transfer.scan_progress": {
+    "other": "进度 {{.Checked}} / {{.Total}}"
+  },
+  "transfer.preparing": {
+    "other": "正在准备传输..."
+  },
+  "transfer.verifying": {
+    "other": "正在校验文件，请稍候..."
+  },
+  "transfer.prepared": {
+    "other": "已准备 {{.Checked}} / {{.Total}} 个文件"
+  },
+  "transfer.files_total": {
+    "other": "共 {{.Total}} 个文件"
+  },
+  "transfer.failed": {
+    "other": "传输失败"
+  },
+  "transfer.retry": {
+    "other": "重试上传"
+  },
+  "transfer.paused": {
+    "other": "已暂停"
+  },
+  "transfer.reconnecting": {
+    "other": "等待电脑重新上线…"
+  },
+  "transfer.backing_up": {
+    "other": "正在备份..."
+  },
+  "transfer.files_progress": {
+    "other": "文件 {{.Done}} / {{.Total}}"
+  },
+  "transfer.uploading": {
+    "other": "正在上传: {{.Name}}"
+  },
+  "transfer.archive_dir": {
+    "other": "电脑保存目录: {{.Path}}"
+  },
+  "transfer.last_saved": {
+    "other": "最新已保存: {{.Path}}"
+  },
+  "transfer.recent_backed": {
+    "other": "最近已备份"
+  },
+  "transfer.pause": {
+    "other": "暂停"
+  },
+  "transfer.resume": {
+    "other": "继续"
+  },
+  "transfer.cancel": {
+    "other": "取消"
+  },
+  "transfer.view_log": {
+    "other": "查看日志"
+  },
+  "transfer.copy": {
+    "other": "复制"
+  },
+  "transfer.copy_log": {
+    "other": "复制日志"
+  },
+  "transfer.copied": {
+    "other": "已复制传输日志到剪贴板"
+  },
+  "transfer.no_log": {
+    "other": "暂无日志可复制"
+  },
+  "transfer.cancel_title": {
+    "other": "取消传输"
+  },
+  "transfer.cancel_body": {
+    "other": "确定取消本次传输吗？\n电脑端未完成的 .part 临时文件将被删除，已备份完成的文件不受影响。"
+  },
+  "transfer.continue": {
+    "other": "继续传输"
+  },
+  "transfer.cancel_confirm": {
+    "other": "取消传输"
+  },
+  "log.title": {
+    "other": "传输日志"
+  },
+  "log.refresh": {
+    "other": "刷新"
+  },
+  "log.copy_all": {
+    "other": "复制全部"
+  },
+  "log.clear": {
+    "other": "清空"
+  },
+  "log.clear_title": {
+    "other": "清空日志"
+  },
+  "log.clear_body": {
+    "other": "确定清空传输日志吗？此操作不可恢复。"
+  },
+  "log.cancel": {
+    "other": "取消"
+  },
+  "log.cleared": {
+    "other": "日志已清空"
+  },
+  "log.empty": {
+    "other": "暂无传输日志"
+  },
+  "log.copied_lines": {
+    "other": "已复制 {{.Count}} 行日志"
+  },
+  "size.calc_on_transfer": {
+    "other": "传输时计算"
+  },
+  "size.pending": {
+    "other": "待计算"
+  },
+  "notif.channel_name": {
+    "other": "传输通知"
+  },
+  "notif.channel_desc": {
+    "other": "照片视频传输进度"
+  },
+  "scan.no_album": {
+    "other": "未找到可扫描的相册，请先选择增量备份目录"
+  },
+  "scan.pick_first": {
+    "other": "请先选择增量备份目录"
+  },
+  "scan.scanning_named": {
+    "other": "正在扫描「{{.Name}}」..."
+  },
+  "scan.scanning": {
+    "other": "正在扫描…"
+  },
+  "scan.progress_pending": {
+    "other": "正在扫描「{{.Name}}」… 已发现 {{.Pending}} 张待传 ({{.Checked}}/{{.Total}})"
+  },
+  "scan.quick": {
+    "other": "快速检查…"
+  },
+  "scan.quick_done": {
+    "other": "「{{.Name}}」快速检查完成 ({{.Pending}})"
+  },
+  "scan.done_phase": {
+    "other": "扫描完成…"
+  },
+  "scan.done_photos": {
+    "other": "「{{.Name}}」扫描完成新照片 · 已发现 {{.Pending}} 张待传"
+  },
+  "scan.found": {
+    "other": "「{{.Name}}」已发现 {{.Pending}} 张待传 · ({{.Checked}}/{{.Total}})"
+  },
+  "scan.ready": {
+    "other": "「{{.Name}}」扫描完成，准备传输 {{.Pending}} 个文件..."
+  },
+  "scan.finished": {
+    "other": "「{{.Name}}」扫描完成"
+  },
+  "scan.all_backed": {
+    "other": "「{{.Name}}」已全部备份，无需传输"
+  },
+  "prep.connecting": {
+    "other": "正在准备 0 / {{.Count}}..."
+  },
+  "prep.start_connect": {
+    "other": "开始连接电脑…"
+  },
+  "err.no_readable": {
+    "other": "没有可读取的文件，请检查权限后重试"
+  },
+  "err.prep_fail": {
+    "other": "准备失败：无法读取文件"
+  },
+  "err.connect_fail": {
+    "other": "无法连接电脑，请确认同一 WiFi 或 USB 调试已开启"
+  },
+  "err.connect_fail_v2": {
+    "other": "无法连接电脑 v2 服务。请确认 PhotoMate 电脑端已打开（WiFi 同网或 USB 调试已授权）"
+  },
+  "err.transfer_fail": {
+    "other": "传输失败: {{.Error}}"
+  },
+  "err.pc_no_confirm": {
+    "other": "电脑未确认文件已保存，请重试备份"
+  },
+  "err.already_on_pc": {
+    "other": "已在电脑备份，无需重复传输"
+  },
+  "err.resume_fail": {
+    "other": "恢复上传失败，无法连接电脑"
+  },
+  "err.resume_gone": {
+    "other": "恢复失败：待上传文件已不存在"
+  },
+  "err.all_backed": {
+    "other": "全部已备份，无需传输"
+  },
+  "err.no_files": {
+    "other": "没有可上传的文件（可能权限不足或文件被删除）"
+  },
+  "transfer.resuming": {
+    "other": "恢复上传中..."
+  },
+  "transfer.reconnect_wait": {
+    "other": "电脑已断开，等待重新连接…"
+  },
+  "transfer.reconnect_wait_sec": {
+    "other": "等待电脑重新上线…（{{.Seconds}}s）"
+  },
+  "transfer.reconnected": {
+    "other": "已重新连接，继续传输…"
+  },
+  "common.cancel": {
+    "other": "取消"
+  },
+  "common.ok": {
+    "other": "知道了"
+  },
+  "btn.log": {
+    "other": "传输日志"
+  },
+  "btn.refresh": {
+    "other": "刷新"
+  },
+  "btn.close": {
+    "other": "关闭"
+  },
+  "btn.got_it": {
+    "other": "知道了"
+  },
+  "settings.title": {
+    "other": "设置"
+  },
+  "settings.section_transfer": {
+    "other": "传输"
+  },
+  "settings.section_general": {
+    "other": "通用"
+  },
+  "settings.section_about": {
+    "other": "关于"
+  },
+  "settings.about_photomate": {
+    "other": "关于影伴"
+  },
+  "settings.about_author": {
+    "other": "关于作者"
+  },
+  "settings.check_update": {
+    "other": "检查更新"
+  },
+  "settings.check_update_sub": {
+    "other": "前往 GitHub 查看最新版本"
+  },
+  "settings.check_update_hint": {
+    "other": "当前版本 {{.Version}}。请在打开的页面中查看是否有更新。"
+  },
+  "settings.oss_licenses": {
+    "other": "开源组件声明"
+  },
+  "settings.oss_licenses_sub": {
+    "other": "查看第三方开源组件许可"
+  },
+  "settings.version": {
+    "other": "版本 {{.Version}}"
+  },
+  "settings.version_loading": {
+    "other": "读取版本中…"
+  },
+  "settings.open_link_failed": {
+    "other": "无法打开链接"
+  },
+  "settings.email_copied": {
+    "other": "邮箱已复制到剪贴板"
+  },
+  "about.photomate_intro": {
+    "other": "影伴（PhotoMate）是宝妈专属的本地照片 / 视频备份工具。把手机里的照片原画质、安全地传到电脑——不上云、不压缩。"
+  },
+  "about.photomate_features": {
+    "other": "• 同 WiFi 自动连接，安卓也支持 USB 数据线传输\n• 一键增量备份，只传新照片\n• 断点续传，原画质归档到电脑按年月整理\n• 本地传输 · 不上云 · 原画质"
+  },
+  "about.photomate_legalese": {
+    "other": "Copyright (c) 2026 coolwasp"
+  },
+  "about.oss_summary": {
+    "other": "影伴基于 Flutter 等开源组件构建。点上方「开源组件声明」可查看完整第三方许可列表（含 Flutter、provider、photo_manager、sqflite 等）。"
+  },
+  "about.author_body": {
+    "other": "coolwasp 是我的网络账号与开源品牌。\n\n我维护 coolwasp 开源套件，包含影伴 PhotoMate 等一系列开源数字资产生产和管理软件。\n\n商业定制开发、技术咨询、合作洽谈欢迎来信。"
+  },
+  "about.github_org": {
+    "other": "GitHub Organization"
+  },
+  "about.homepage": {
+    "other": "个人主页"
+  },
+  "about.contact": {
+    "other": "商务与合作"
+  }
+}

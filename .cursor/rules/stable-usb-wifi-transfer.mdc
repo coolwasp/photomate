@@ -1,0 +1,44 @@
+---
+description: USB/WiFi 连接与传输核心代码已稳定，禁止随意改动；改前必须先征得用户同意
+alwaysApply: true
+---
+
+# USB / WiFi 连接与传输核心代码保护
+
+当前 **USB 连接、USB 传图、WiFi 连接、WiFi 传图** 均已稳定。相关核心逻辑视为冻结区。
+
+## 强制流程
+
+1. **禁止**在未征得用户明确同意前，修改下列文件或等价逻辑。
+2. 若任务看似必须动到冻结区：先用中文说明「要改什么、为什么、风险」，**等用户确认后再改**。
+3. 用户未回复同意前：只做分析、方案对比，或改冻结区以外的代码（UI 文案、i18n、非传输路径等）。
+4. 即使用户说「修 bug / 优化」，只要触及冻结区，仍须先提示并确认——除非用户本轮已明确点名「可以改连接/传输核心」。
+
+## 冻结文件（改前必须提示）
+
+### 桌面端 `desktop-go`
+
+- `internal/transfer/coordinator.go`（及同包分片/会话核心）
+- `internal/discovery/discovery.go`
+- `internal/adb/adb.go`
+- `internal/usb/service.go`
+- `packages/protocol-go/` 中与端口、握手、分片、发现魔数相关的常量与消息定义
+
+### 手机端 `mobile`
+
+- `lib/data/services/discovery_service.dart`
+- `lib/data/services/transfer_service_v2.dart`
+- `lib/data/services/v2_connect_probe.dart`
+- `lib/data/services/transfer_speed_probe.dart`
+- `lib/data/repositories/transfer_repository_impl.dart`
+- `packages/protocol/` 中与 V2 握手、发现、分片相关的协议定义
+
+## 允许不提示的改动（仍须最小变更）
+
+- 纯 UI / 文案 / i18n / 托盘菜单（不改传输状态判定逻辑）
+- 日志文案、与传输无关的工具脚本
+- 明确不触及连接探测、握手、会话、分片发送/接收路径的改动
+
+## 提示话术示例
+
+> 该改动会触及已稳定的 USB/WiFi 连接或传输核心（例如 `…`）。按项目约定需你确认后才能改。是否继续？

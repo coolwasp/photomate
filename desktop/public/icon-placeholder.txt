@@ -1,0 +1,3 @@
+# 影伴 PhotoMate 打包占位图标
+# electron-builder 需要 public/icon.ico (Windows) 和 public/icon.icns (macOS)
+# 正式发版请替换为 256x256 品牌图标

@@ -1,0 +1,45 @@
+name: photomate
+description: 影伴 PhotoMate - 宝妈专属无损照片视频传输工具
+publish_to: none
+version: 1.0.1+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  photomate_protocol:
+    path: ../packages/protocol
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  permission_handler: ^11.3.1
+  photo_manager: ^3.2.0
+  path_provider: ^2.1.3
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+  device_info_plus: ^10.1.0
+  network_info_plus: ^5.0.3
+  connectivity_plus: ^6.0.3
+  crypto: ^3.0.3
+  uuid: ^4.4.0
+  intl: ^0.20.2
+  flutter_local_notifications: ^17.2.1+2
+  workmanager: ^0.9.0
+  sqflite: ^2.3.3+1
+  url_launcher: ^6.3.1
+  package_info_plus: ^8.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/i18n/

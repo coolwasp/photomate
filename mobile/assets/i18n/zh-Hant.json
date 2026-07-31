@@ -1,0 +1,554 @@
+{
+  "app.name": {
+    "other": "影伴"
+  },
+  "app.subtitle_line1": {
+    "other": "把寶寶照片\n安全傳到電腦"
+  },
+  "app.tagline": {
+    "other": "同WiFi自動連線 · 插線也能傳 · 百分百原畫質"
+  },
+  "label.language": {
+    "other": "語言"
+  },
+  "setting.force_retransfer": {
+    "other": "強制再次傳輸並覆蓋"
+  },
+  "setting.force_retransfer_hint": {
+    "other": "開啟後無視電腦端秒傳設定，強制重新上傳並覆蓋。關閉則依電腦端設定（預設：已傳過且本機刪除的也不再傳）。"
+  },
+  "lang.system": {
+    "other": "跟隨系統"
+  },
+  "lang.en": {
+    "other": "English"
+  },
+  "lang.zh_Hans": {
+    "other": "简体中文"
+  },
+  "lang.zh_Hant": {
+    "other": "繁體中文"
+  },
+  "lang.es": {
+    "other": "Español"
+  },
+  "lang.ja": {
+    "other": "日本語"
+  },
+  "device.phone_default": {
+    "other": "我的手機"
+  },
+  "device.pc_label": {
+    "other": "電腦: {{.Name}}"
+  },
+  "device.pc_usb": {
+    "other": "電腦 (USB)"
+  },
+  "status.disconnected": {
+    "other": "未連線"
+  },
+  "status.disconnected_hint": {
+    "other": "請確保手機和電腦在同一WiFi"
+  },
+  "status.discovering": {
+    "other": "正在尋找電腦..."
+  },
+  "status.discovering_hint": {
+    "other": "自動搜尋中，請稍等"
+  },
+  "status.connected": {
+    "other": "已連線"
+  },
+  "status.connected_hint": {
+    "other": "可以開始傳輸啦"
+  },
+  "status.transferring": {
+    "other": "傳輸中"
+  },
+  "status.transferring_hint": {
+    "other": "請勿關閉應用"
+  },
+  "status.usb_connected": {
+    "other": "有線已連線"
+  },
+  "status.usb_connected_hint": {
+    "other": "傳輸線傳輸模式"
+  },
+  "btn.transfer_log": {
+    "other": "傳輸日誌"
+  },
+  "btn.select_media": {
+    "other": "選擇照片和影片"
+  },
+  "btn.one_tap_transfer": {
+    "other": "一鍵傳輸"
+  },
+  "btn.one_tap_transfer_count": {
+    "other": "一鍵傳輸 ({{.Count}} 個)"
+  },
+  "home.empty_album": {
+    "other": "相簿裡還沒有照片哦"
+  },
+  "home.recent_files": {
+    "other": "最近 {{.Count}} 個檔案"
+  },
+  "home.loading_album": {
+    "other": "正在載入相簿…"
+  },
+  "home.view_all": {
+    "other": "查看全部"
+  },
+  "home.incremental_dir": {
+    "other": "增量備份目錄"
+  },
+  "home.pick_album": {
+    "other": "請選擇相簿"
+  },
+  "home.album_scan_only": {
+    "other": "{{.Count}} 項 · 僅掃描此目錄"
+  },
+  "home.incremental_backup": {
+    "other": "一鍵增量備份（只傳新照片）"
+  },
+  "home.resume_title": {
+    "other": "偵測到未完成的上傳（{{.Count}} 個檔案）"
+  },
+  "home.resume_hint": {
+    "other": "請點擊「繼續上傳」手動恢復，避免自動續傳導致卡死"
+  },
+  "home.resuming": {
+    "other": "恢復中..."
+  },
+  "home.resume": {
+    "other": "繼續上傳"
+  },
+  "home.discard": {
+    "other": "放棄"
+  },
+  "gallery.title": {
+    "other": "選擇要傳輸的檔案"
+  },
+  "gallery.select_all": {
+    "other": "全選資料夾"
+  },
+  "gallery.deselect_all": {
+    "other": "取消全選"
+  },
+  "gallery.no_albums": {
+    "other": "沒有找到相簿，請檢查照片權限"
+  },
+  "gallery.loading_latest": {
+    "other": "正在載入最新照片…"
+  },
+  "gallery.selected_all": {
+    "other": "已選資料夾全部 {{.Count}} 個 · {{.Size}}"
+  },
+  "gallery.selected": {
+    "other": "已選 {{.Count}} 個 · {{.Size}}"
+  },
+  "gallery.start_transfer": {
+    "other": "開始傳輸"
+  },
+  "gallery.filter_all": {
+    "other": "全部"
+  },
+  "gallery.filter_photo": {
+    "other": "照片"
+  },
+  "gallery.filter_video": {
+    "other": "影片"
+  },
+  "gallery.loading_album": {
+    "other": "正在載入「{{.Name}}」中的照片…"
+  },
+  "gallery.loaded_scroll": {
+    "other": "「{{.Name}}」已載入 {{.Count}} 項 · 繼續下滑載入更早照片"
+  },
+  "gallery.loaded_hint": {
+    "other": "已載入 {{.Count}} 項 · 下滑載入更早照片"
+  },
+  "gallery.loaded_complete": {
+    "other": "「{{.Name}}」已載入 {{.Count}} 項 · 按日期新→舊"
+  },
+  "gallery.load_more_hint": {
+    "other": "繼續下滑載入更早的照片"
+  },
+  "media.select_day": {
+    "other": "全選本日"
+  },
+  "media.deselect_day": {
+    "other": "取消本日"
+  },
+  "album.pick_title": {
+    "other": "選擇相簿"
+  },
+  "album.pick_hint": {
+    "other": "列表由系統相簿 API 動態讀取，各機型資料夾名稱與數量可能不同"
+  },
+  "album.items": {
+    "other": "{{.Count}} 項"
+  },
+  "album.items_of_total": {
+    "other": "{{.Count}} 項 · 共 {{.Total}} 個相簿"
+  },
+  "album.pick_folder": {
+    "other": "點擊選擇要傳輸的資料夾"
+  },
+  "album.cat_all": {
+    "other": "全部照片"
+  },
+  "album.cat_all_sub": {
+    "other": "系統彙總的「所有照片」虛擬相簿"
+  },
+  "album.cat_system": {
+    "other": "系統相簿"
+  },
+  "album.cat_system_sub": {
+    "other": "相機、截圖、下載等"
+  },
+  "album.cat_app": {
+    "other": "應用相簿"
+  },
+  "album.cat_app_sub": {
+    "other": "微信、QQ 等應用保存的媒體"
+  },
+  "album.cat_other": {
+    "other": "其他相簿"
+  },
+  "album.cat_other_sub": {
+    "other": "其餘系統識別的相簿"
+  },
+  "album.all_photos": {
+    "other": "全部照片"
+  },
+  "album.all_include": {
+    "other": "包含手機內所有照片與影片"
+  },
+  "album.media_from_app": {
+    "other": "應用保存的媒體"
+  },
+  "album.system_album": {
+    "other": "系統相簿"
+  },
+  "date.today": {
+    "other": "今天"
+  },
+  "date.yesterday": {
+    "other": "昨天"
+  },
+  "date.ymd_pattern": {
+    "other": "yyyy年M月d日"
+  },
+  "transfer.scanning": {
+    "other": "增量備份掃描中"
+  },
+  "transfer.pending_count": {
+    "other": "待傳 {{.Count}}"
+  },
+  "transfer.comparing": {
+    "other": "正在比對已備份檔案..."
+  },
+  "transfer.current": {
+    "other": "當前: {{.Name}}"
+  },
+  "transfer.scan_progress": {
+    "other": "進度 {{.Checked}} / {{.Total}}"
+  },
+  "transfer.preparing": {
+    "other": "正在準備傳輸..."
+  },
+  "transfer.verifying": {
+    "other": "正在校驗檔案，請稍候..."
+  },
+  "transfer.prepared": {
+    "other": "已準備 {{.Checked}} / {{.Total}} 個檔案"
+  },
+  "transfer.files_total": {
+    "other": "共 {{.Total}} 個檔案"
+  },
+  "transfer.failed": {
+    "other": "傳輸失敗"
+  },
+  "transfer.retry": {
+    "other": "重試上傳"
+  },
+  "transfer.paused": {
+    "other": "已暫停"
+  },
+  "transfer.reconnecting": {
+    "other": "等待電腦重新上線…"
+  },
+  "transfer.backing_up": {
+    "other": "正在備份..."
+  },
+  "transfer.files_progress": {
+    "other": "檔案 {{.Done}} / {{.Total}}"
+  },
+  "transfer.uploading": {
+    "other": "正在上傳: {{.Name}}"
+  },
+  "transfer.archive_dir": {
+    "other": "電腦保存目錄: {{.Path}}"
+  },
+  "transfer.last_saved": {
+    "other": "最新已保存: {{.Path}}"
+  },
+  "transfer.recent_backed": {
+    "other": "最近已備份"
+  },
+  "transfer.pause": {
+    "other": "暫停"
+  },
+  "transfer.resume": {
+    "other": "繼續"
+  },
+  "transfer.cancel": {
+    "other": "取消"
+  },
+  "transfer.view_log": {
+    "other": "查看日誌"
+  },
+  "transfer.copy": {
+    "other": "複製"
+  },
+  "transfer.copy_log": {
+    "other": "複製日誌"
+  },
+  "transfer.copied": {
+    "other": "已複製傳輸日誌到剪貼簿"
+  },
+  "transfer.no_log": {
+    "other": "暫無日誌可複製"
+  },
+  "transfer.cancel_title": {
+    "other": "取消傳輸"
+  },
+  "transfer.cancel_body": {
+    "other": "確定取消本次傳輸嗎？\n電腦端未完成的 .part 暫存檔將被刪除，已備份完成的檔案不受影響。"
+  },
+  "transfer.continue": {
+    "other": "繼續傳輸"
+  },
+  "transfer.cancel_confirm": {
+    "other": "取消傳輸"
+  },
+  "log.title": {
+    "other": "傳輸日誌"
+  },
+  "log.refresh": {
+    "other": "刷新"
+  },
+  "log.copy_all": {
+    "other": "複製全部"
+  },
+  "log.clear": {
+    "other": "清空"
+  },
+  "log.clear_title": {
+    "other": "清空日誌"
+  },
+  "log.clear_body": {
+    "other": "確定清空傳輸日誌嗎？此操作不可恢復。"
+  },
+  "log.cancel": {
+    "other": "取消"
+  },
+  "log.cleared": {
+    "other": "日誌已清空"
+  },
+  "log.empty": {
+    "other": "暫無傳輸日誌"
+  },
+  "log.copied_lines": {
+    "other": "已複製 {{.Count}} 行日誌"
+  },
+  "size.calc_on_transfer": {
+    "other": "傳輸時計算"
+  },
+  "size.pending": {
+    "other": "待計算"
+  },
+  "notif.channel_name": {
+    "other": "傳輸通知"
+  },
+  "notif.channel_desc": {
+    "other": "照片影片傳輸進度"
+  },
+  "scan.no_album": {
+    "other": "未找到可掃描的相簿，請先選擇增量備份目錄"
+  },
+  "scan.pick_first": {
+    "other": "請先選擇增量備份目錄"
+  },
+  "scan.scanning_named": {
+    "other": "正在掃描「{{.Name}}」..."
+  },
+  "scan.scanning": {
+    "other": "正在掃描…"
+  },
+  "scan.progress_pending": {
+    "other": "正在掃描「{{.Name}}」… 已發現 {{.Pending}} 張待傳 ({{.Checked}}/{{.Total}})"
+  },
+  "scan.quick": {
+    "other": "快速檢查…"
+  },
+  "scan.quick_done": {
+    "other": "「{{.Name}}」快速檢查完成 ({{.Pending}})"
+  },
+  "scan.done_phase": {
+    "other": "掃描完成…"
+  },
+  "scan.done_photos": {
+    "other": "「{{.Name}}」掃描完成新照片 · 已發現 {{.Pending}} 張待傳"
+  },
+  "scan.found": {
+    "other": "「{{.Name}}」已發現 {{.Pending}} 張待傳 · ({{.Checked}}/{{.Total}})"
+  },
+  "scan.ready": {
+    "other": "「{{.Name}}」掃描完成，準備傳輸 {{.Pending}} 個檔案..."
+  },
+  "scan.finished": {
+    "other": "「{{.Name}}」掃描完成"
+  },
+  "scan.all_backed": {
+    "other": "「{{.Name}}」已全部備份，無需傳輸"
+  },
+  "prep.connecting": {
+    "other": "正在準備 0 / {{.Count}}..."
+  },
+  "prep.start_connect": {
+    "other": "開始連接電腦…"
+  },
+  "err.no_readable": {
+    "other": "沒有可讀取的檔案，請檢查權限後重試"
+  },
+  "err.prep_fail": {
+    "other": "準備失敗：無法讀取檔案"
+  },
+  "err.connect_fail": {
+    "other": "無法連接電腦，請確認同一 WiFi 或 USB 偵錯已開啟"
+  },
+  "err.connect_fail_v2": {
+    "other": "無法連接電腦 v2 服務。請確認 PhotoMate 電腦端已開啟（WiFi 同網或 USB 偵錯已授權）"
+  },
+  "err.transfer_fail": {
+    "other": "傳輸失敗: {{.Error}}"
+  },
+  "err.pc_no_confirm": {
+    "other": "電腦未確認檔案已保存，請重試備份"
+  },
+  "err.already_on_pc": {
+    "other": "已在電腦備份，無需重複傳輸"
+  },
+  "err.resume_fail": {
+    "other": "恢復上傳失敗，無法連接電腦"
+  },
+  "err.resume_gone": {
+    "other": "恢復失敗：待上傳檔案已不存在"
+  },
+  "err.all_backed": {
+    "other": "全部已備份，無需傳輸"
+  },
+  "err.no_files": {
+    "other": "沒有可上傳的檔案（可能權限不足或檔案被刪除）"
+  },
+  "transfer.resuming": {
+    "other": "恢復上傳中..."
+  },
+  "transfer.reconnect_wait": {
+    "other": "電腦已斷開，等待重新連接…"
+  },
+  "transfer.reconnect_wait_sec": {
+    "other": "等待電腦重新上線…（{{.Seconds}}s）"
+  },
+  "transfer.reconnected": {
+    "other": "已重新連接，繼續傳輸…"
+  },
+  "common.cancel": {
+    "other": "取消"
+  },
+  "common.ok": {
+    "other": "瞭解"
+  },
+  "btn.log": {
+    "other": "傳輸日誌"
+  },
+  "btn.refresh": {
+    "other": "刷新"
+  },
+  "btn.close": {
+    "other": "關閉"
+  },
+  "btn.got_it": {
+    "other": "瞭解"
+  },
+  "settings.title": {
+    "other": "設定"
+  },
+  "settings.section_transfer": {
+    "other": "傳輸"
+  },
+  "settings.section_general": {
+    "other": "一般"
+  },
+  "settings.section_about": {
+    "other": "關於"
+  },
+  "settings.about_photomate": {
+    "other": "關於影伴"
+  },
+  "settings.about_author": {
+    "other": "關於作者"
+  },
+  "settings.check_update": {
+    "other": "檢查更新"
+  },
+  "settings.check_update_sub": {
+    "other": "前往 GitHub 查看最新版本"
+  },
+  "settings.check_update_hint": {
+    "other": "目前版本 {{.Version}}。請在開啟的頁面中查看是否有更新。"
+  },
+  "settings.oss_licenses": {
+    "other": "開源元件聲明"
+  },
+  "settings.oss_licenses_sub": {
+    "other": "查看第三方開源元件授權"
+  },
+  "settings.version": {
+    "other": "版本 {{.Version}}"
+  },
+  "settings.version_loading": {
+    "other": "讀取版本中…"
+  },
+  "settings.open_link_failed": {
+    "other": "無法開啟連結"
+  },
+  "settings.email_copied": {
+    "other": "電子郵件已複製到剪貼簿"
+  },
+  "about.photomate_intro": {
+    "other": "影伴（PhotoMate）是寶媽專屬的本機照片 / 影片備份工具。把手機裡的照片原畫質、安全地傳到電腦——不上雲、不壓縮。"
+  },
+  "about.photomate_features": {
+    "other": "• 同 WiFi 自動連線，Android 也支援 USB 傳輸\n• 一鍵增量備份，只傳新照片\n• 斷點續傳，原畫質歸檔到電腦並依年月整理\n• 本機傳輸 · 不上雲 · 原畫質"
+  },
+  "about.photomate_legalese": {
+    "other": "Copyright (c) 2026 coolwasp"
+  },
+  "about.oss_summary": {
+    "other": "影伴基於 Flutter 等開源元件構建。點上方「開源元件聲明」可查看完整第三方授權列表。"
+  },
+  "about.author_body": {
+    "other": "coolwasp 是我的網路帳號與開源品牌。\n\n我維護 coolwasp 開源套件，包含影伴 PhotoMate 等一系列開源數位資產生產與管理軟體。\n\n商業客製開發、技術諮詢、合作洽談歡迎來信。"
+  },
+  "about.github_org": {
+    "other": "GitHub Organization"
+  },
+  "about.homepage": {
+    "other": "個人主頁"
+  },
+  "about.contact": {
+    "other": "商務與合作"
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "app.name": {
+    "other": "PhotoMate"
+  },
+  "app.subtitle_line1": {
+    "other": "Transfiere fotos del bebé\nde forma segura al PC"
+  },
+  "app.tagline": {
+    "other": "Conexión automática en la misma WiFi · También por cable · Calidad original al 100%"
+  },
+  "label.language": {
+    "other": "Idioma"
+  },
+  "setting.force_retransfer": {
+    "other": "Forzar reenvío y sobrescribir"
+  },
+  "setting.force_retransfer_hint": {
+    "other": "Si está activado, ignora la configuración del PC y vuelve a subir sobrescribiendo. Si está desactivado, sigue al PC (por defecto: no reenviar aunque se hayan borrado localmente)."
+  },
+  "lang.system": {
+    "other": "Seguir sistema"
+  },
+  "lang.en": {
+    "other": "English"
+  },
+  "lang.zh_Hans": {
+    "other": "简体中文"
+  },
+  "lang.zh_Hant": {
+    "other": "繁體中文"
+  },
+  "lang.es": {
+    "other": "Español"
+  },
+  "lang.ja": {
+    "other": "日本語"
+  },
+  "device.phone_default": {
+    "other": "Mi teléfono"
+  },
+  "device.pc_label": {
+    "other": "PC: {{.Name}}"
+  },
+  "device.pc_usb": {
+    "other": "PC (USB)"
+  },
+  "status.disconnected": {
+    "other": "Sin conexión"
+  },
+  "status.disconnected_hint": {
+    "other": "Asegúrate de que el teléfono y el PC estén en la misma WiFi"
+  },
+  "status.discovering": {
+    "other": "Buscando PC..."
+  },
+  "status.discovering_hint": {
+    "other": "Búsqueda automática, espera un momento"
+  },
+  "status.connected": {
+    "other": "Conectado"
+  },
+  "status.connected_hint": {
+    "other": "Listo para transferir"
+  },
+  "status.transferring": {
+    "other": "Transfiriendo"
+  },
+  "status.transferring_hint": {
+    "other": "No cierres la aplicación"
+  },
+  "status.usb_connected": {
+    "other": "USB conectado"
+  },
+  "status.usb_connected_hint": {
+    "other": "Modo de transferencia por cable"
+  },
+  "btn.transfer_log": {
+    "other": "Registro de transferencia"
+  },
+  "btn.select_media": {
+    "other": "Seleccionar fotos y videos"
+  },
+  "btn.one_tap_transfer": {
+    "other": "Transferir todo"
+  },
+  "btn.one_tap_transfer_count": {
+    "other": "Transferir todo ({{.Count}})"
+  },
+  "home.empty_album": {
+    "other": "Aún no hay fotos en el álbum"
+  },
+  "home.recent_files": {
+    "other": "Últimos {{.Count}} archivos"
+  },
+  "home.loading_album": {
+    "other": "Cargando álbum…"
+  },
+  "home.view_all": {
+    "other": "Ver todo"
+  },
+  "home.incremental_dir": {
+    "other": "Carpeta de copia incremental"
+  },
+  "home.pick_album": {
+    "other": "Selecciona un álbum"
+  },
+  "home.album_scan_only": {
+    "other": "{{.Count}} elementos · escanear solo esta carpeta"
+  },
+  "home.incremental_backup": {
+    "other": "Copia incremental (solo fotos nuevas)"
+  },
+  "home.resume_title": {
+    "other": "Subida incompleta detectada ({{.Count}} archivos)"
+  },
+  "home.resume_hint": {
+    "other": "Pulsa \"Reanudar subida\" para continuar manualmente y evitar bloqueos por reanudación automática"
+  },
+  "home.resuming": {
+    "other": "Reanudando..."
+  },
+  "home.resume": {
+    "other": "Reanudar subida"
+  },
+  "home.discard": {
+    "other": "Descartar"
+  },
+  "gallery.title": {
+    "other": "Seleccionar archivos para transferir"
+  },
+  "gallery.select_all": {
+    "other": "Seleccionar toda la carpeta"
+  },
+  "gallery.deselect_all": {
+    "other": "Deseleccionar todo"
+  },
+  "gallery.no_albums": {
+    "other": "No se encontraron álbumes. Comprueba los permisos de fotos"
+  },
+  "gallery.loading_latest": {
+    "other": "Cargando fotos más recientes…"
+  },
+  "gallery.selected_all": {
+    "other": "Todos los {{.Count}} de la carpeta · {{.Size}}"
+  },
+  "gallery.selected": {
+    "other": "{{.Count}} seleccionados · {{.Size}}"
+  },
+  "gallery.start_transfer": {
+    "other": "Iniciar transferencia"
+  },
+  "gallery.filter_all": {
+    "other": "Todo"
+  },
+  "gallery.filter_photo": {
+    "other": "Fotos"
+  },
+  "gallery.filter_video": {
+    "other": "Videos"
+  },
+  "gallery.loading_album": {
+    "other": "Cargando fotos de \"{{.Name}}\"…"
+  },
+  "gallery.loaded_scroll": {
+    "other": "\"{{.Name}}\": {{.Count}} cargados · desliza para fotos anteriores"
+  },
+  "gallery.loaded_hint": {
+    "other": "{{.Count}} cargados · desliza para fotos anteriores"
+  },
+  "gallery.loaded_complete": {
+    "other": "\"{{.Name}}\": {{.Count}} cargados · más recientes primero"
+  },
+  "gallery.load_more_hint": {
+    "other": "Desliza hacia abajo para cargar fotos anteriores"
+  },
+  "media.select_day": {
+    "other": "Seleccionar este día"
+  },
+  "media.deselect_day": {
+    "other": "Deseleccionar este día"
+  },
+  "album.pick_title": {
+    "other": "Seleccionar álbum"
+  },
+  "album.pick_hint": {
+    "other": "La lista se lee dinámicamente de la API del álbum del sistema; los nombres y cantidades pueden variar según el dispositivo"
+  },
+  "album.items": {
+    "other": "{{.Count}} elementos"
+  },
+  "album.items_of_total": {
+    "other": "{{.Count}} elementos · {{.Total}} álbumes en total"
+  },
+  "album.pick_folder": {
+    "other": "Pulsa para seleccionar una carpeta para transferir"
+  },
+  "album.cat_all": {
+    "other": "Todas las fotos"
+  },
+  "album.cat_all_sub": {
+    "other": "Álbum virtual del sistema \"Todas las fotos\""
+  },
+  "album.cat_system": {
+    "other": "Álbumes del sistema"
+  },
+  "album.cat_system_sub": {
+    "other": "Cámara, capturas, descargas, etc."
+  },
+  "album.cat_app": {
+    "other": "Álbumes de apps"
+  },
+  "album.cat_app_sub": {
+    "other": "Medios guardados por WeChat, QQ, etc."
+  },
+  "album.cat_other": {
+    "other": "Otros álbumes"
+  },
+  "album.cat_other_sub": {
+    "other": "Otros álbumes reconocidos por el sistema"
+  },
+  "album.all_photos": {
+    "other": "Todas las fotos"
+  },
+  "album.all_include": {
+    "other": "Incluye todas las fotos y videos del teléfono"
+  },
+  "album.media_from_app": {
+    "other": "Medios guardados por apps"
+  },
+  "album.system_album": {
+    "other": "Álbumes del sistema"
+  },
+  "date.today": {
+    "other": "Hoy"
+  },
+  "date.yesterday": {
+    "other": "Ayer"
+  },
+  "date.ymd_pattern": {
+    "other": "d MMM y"
+  },
+  "transfer.scanning": {
+    "other": "Escaneando copia incremental"
+  },
+  "transfer.pending_count": {
+    "other": "{{.Count}} pendientes"
+  },
+  "transfer.comparing": {
+    "other": "Comparando con archivos respaldados..."
+  },
+  "transfer.current": {
+    "other": "Actual: {{.Name}}"
+  },
+  "transfer.scan_progress": {
+    "other": "Progreso {{.Checked}} / {{.Total}}"
+  },
+  "transfer.preparing": {
+    "other": "Preparando transferencia..."
+  },
+  "transfer.verifying": {
+    "other": "Verificando archivos, espera..."
+  },
+  "transfer.prepared": {
+    "other": "Preparados {{.Checked}} / {{.Total}} archivos"
+  },
+  "transfer.files_total": {
+    "other": "{{.Total}} archivos en total"
+  },
+  "transfer.failed": {
+    "other": "Transferencia fallida"
+  },
+  "transfer.retry": {
+    "other": "Reintentar subida"
+  },
+  "transfer.paused": {
+    "other": "En pausa"
+  },
+  "transfer.reconnecting": {
+    "other": "Esperando a que el PC vuelva a estar en línea…"
+  },
+  "transfer.backing_up": {
+    "other": "Copiando..."
+  },
+  "transfer.files_progress": {
+    "other": "Archivos {{.Done}} / {{.Total}}"
+  },
+  "transfer.uploading": {
+    "other": "Subiendo: {{.Name}}"
+  },
+  "transfer.archive_dir": {
+    "other": "Carpeta de guardado en PC: {{.Path}}"
+  },
+  "transfer.last_saved": {
+    "other": "Último guardado: {{.Path}}"
+  },
+  "transfer.recent_backed": {
+    "other": "Copiados recientemente"
+  },
+  "transfer.pause": {
+    "other": "Pausar"
+  },
+  "transfer.resume": {
+    "other": "Continuar"
+  },
+  "transfer.cancel": {
+    "other": "Cancelar"
+  },
+  "transfer.view_log": {
+    "other": "Ver registro"
+  },
+  "transfer.copy": {
+    "other": "Copiar"
+  },
+  "transfer.copy_log": {
+    "other": "Copiar registro"
+  },
+  "transfer.copied": {
+    "other": "Registro de transferencia copiado al portapapeles"
+  },
+  "transfer.no_log": {
+    "other": "No hay registro para copiar"
+  },
+  "transfer.cancel_title": {
+    "other": "Cancelar transferencia"
+  },
+  "transfer.cancel_body": {
+    "other": "¿Cancelar esta transferencia?\nSe eliminarán los archivos .part incompletos en el PC; las copias completadas no se verán afectadas."
+  },
+  "transfer.continue": {
+    "other": "Continuar transferencia"
+  },
+  "transfer.cancel_confirm": {
+    "other": "Cancelar transferencia"
+  },
+  "log.title": {
+    "other": "Registro de transferencia"
+  },
+  "log.refresh": {
+    "other": "Actualizar"
+  },
+  "log.copy_all": {
+    "other": "Copiar todo"
+  },
+  "log.clear": {
+    "other": "Vaciar"
+  },
+  "log.clear_title": {
+    "other": "Vaciar registro"
+  },
+  "log.clear_body": {
+    "other": "¿Vaciar el registro de transferencia? Esta acción no se puede deshacer."
+  },
+  "log.cancel": {
+    "other": "Cancelar"
+  },
+  "log.cleared": {
+    "other": "Registro vaciado"
+  },
+  "log.empty": {
+    "other": "Aún no hay registro de transferencia"
+  },
+  "log.copied_lines": {
+    "other": "Copiadas {{.Count}} líneas del registro"
+  },
+  "size.calc_on_transfer": {
+    "other": "Se calcula durante la transferencia"
+  },
+  "size.pending": {
+    "other": "Pendiente"
+  },
+  "notif.channel_name": {
+    "other": "Notificaciones de transferencia"
+  },
+  "notif.channel_desc": {
+    "other": "Progreso de transferencia de fotos y videos"
+  },
+  "scan.no_album": {
+    "other": "No se encontró un álbum escaneable. Selecciona primero una carpeta de copia incremental"
+  },
+  "scan.pick_first": {
+    "other": "Selecciona primero una carpeta de copia incremental"
+  },
+  "scan.scanning_named": {
+    "other": "Escaneando \"{{.Name}}\"..."
+  },
+  "scan.scanning": {
+    "other": "Escaneando…"
+  },
+  "scan.progress_pending": {
+    "other": "Escaneando \"{{.Name}}\"… {{.Pending}} pendientes ({{.Checked}}/{{.Total}})"
+  },
+  "scan.quick": {
+    "other": "Comprobación rápida…"
+  },
+  "scan.quick_done": {
+    "other": "Comprobación rápida de \"{{.Name}}\" completada ({{.Pending}})"
+  },
+  "scan.done_phase": {
+    "other": "Escaneo completado…"
+  },
+  "scan.done_photos": {
+    "other": "Escaneo de \"{{.Name}}\" completado · {{.Pending}} fotos nuevas pendientes"
+  },
+  "scan.found": {
+    "other": "\"{{.Name}}\": {{.Pending}} pendientes · ({{.Checked}}/{{.Total}})"
+  },
+  "scan.ready": {
+    "other": "Escaneo de \"{{.Name}}\" completado, preparando {{.Pending}} archivos..."
+  },
+  "scan.finished": {
+    "other": "Escaneo de \"{{.Name}}\" completado"
+  },
+  "scan.all_backed": {
+    "other": "\"{{.Name}}\" totalmente respaldado, nada que transferir"
+  },
+  "prep.connecting": {
+    "other": "Preparando 0 / {{.Count}}..."
+  },
+  "prep.start_connect": {
+    "other": "Conectando al PC…"
+  },
+  "err.no_readable": {
+    "other": "No hay archivos legibles. Comprueba los permisos e inténtalo de nuevo"
+  },
+  "err.prep_fail": {
+    "other": "Error de preparación: no se pueden leer los archivos"
+  },
+  "err.connect_fail": {
+    "other": "No se puede conectar al PC. Confirma la misma WiFi o que la depuración USB esté activada"
+  },
+  "err.connect_fail_v2": {
+    "other": "No se puede conectar al servicio v2 del PC. Asegúrate de que PhotoMate en el PC esté abierto (misma WiFi o depuración USB autorizada)"
+  },
+  "err.transfer_fail": {
+    "other": "Transferencia fallida: {{.Error}}"
+  },
+  "err.pc_no_confirm": {
+    "other": "El PC no confirmó el guardado. Reintenta la copia"
+  },
+  "err.already_on_pc": {
+    "other": "Ya respaldado en el PC, no hace falta transferir de nuevo"
+  },
+  "err.resume_fail": {
+    "other": "Error al reanudar: no se puede conectar al PC"
+  },
+  "err.resume_gone": {
+    "other": "Error al reanudar: los archivos a subir ya no existen"
+  },
+  "err.all_backed": {
+    "other": "Todo respaldado, nada que transferir"
+  },
+  "err.no_files": {
+    "other": "No hay archivos para subir (permisos insuficientes o archivos eliminados)"
+  },
+  "transfer.resuming": {
+    "other": "Reanudando subida..."
+  },
+  "transfer.reconnect_wait": {
+    "other": "PC desconectado, esperando reconexión…"
+  },
+  "transfer.reconnect_wait_sec": {
+    "other": "Esperando a que el PC vuelva a estar en línea… ({{.Seconds}}s)"
+  },
+  "transfer.reconnected": {
+    "other": "Reconectado, reanudando transferencia…"
+  },
+  "common.cancel": {
+    "other": "Cancelar"
+  },
+  "common.ok": {
+    "other": "Entendido"
+  },
+  "btn.log": {
+    "other": "Registro de transferencia"
+  },
+  "btn.refresh": {
+    "other": "Actualizar"
+  },
+  "btn.close": {
+    "other": "Cerrar"
+  },
+  "btn.got_it": {
+    "other": "Entendido"
+  },
+  "settings.title": {
+    "other": "Ajustes"
+  },
+  "settings.section_transfer": {
+    "other": "Transferencia"
+  },
+  "settings.section_general": {
+    "other": "General"
+  },
+  "settings.section_about": {
+    "other": "Acerca de"
+  },
+  "settings.about_photomate": {
+    "other": "Acerca de PhotoMate"
+  },
+  "settings.about_author": {
+    "other": "Sobre el autor"
+  },
+  "settings.check_update": {
+    "other": "Buscar actualizaciones"
+  },
+  "settings.check_update_sub": {
+    "other": "Abrir GitHub para la ultima version"
+  },
+  "settings.check_update_hint": {
+    "other": "Version actual {{.Version}}. Revise la pagina abierta por actualizaciones."
+  },
+  "settings.oss_licenses": {
+    "other": "Licencias de codigo abierto"
+  },
+  "settings.oss_licenses_sub": {
+    "other": "Ver licencias de terceros"
+  },
+  "settings.version": {
+    "other": "Version {{.Version}}"
+  },
+  "settings.version_loading": {
+    "other": "Cargando version…"
+  },
+  "settings.open_link_failed": {
+    "other": "No se pudo abrir el enlace"
+  },
+  "settings.email_copied": {
+    "other": "Correo copiado al portapapeles"
+  },
+  "about.photomate_intro": {
+    "other": "PhotoMate es una herramienta local de copia de fotos/videos. Transfiere originales del telefono al PC de forma segura: sin nube ni compresion."
+  },
+  "about.photomate_features": {
+    "other": "• Conexion automatica en el mismo Wi-Fi; Android tambien admite USB\n• Copia incremental con un toque\n• Reanudacion; originales archivados por ano/mes en el PC\n• Transferencia local · Sin nube · Calidad original"
+  },
+  "about.photomate_legalese": {
+    "other": "Copyright (c) 2026 coolwasp"
+  },
+  "about.oss_summary": {
+    "other": "PhotoMate se basa en Flutter y otros componentes de codigo abierto. Pulse Licencias para ver la lista completa."
+  },
+  "about.author_body": {
+    "other": "coolwasp es mi identidad en linea y marca de codigo abierto.\n\nMantengo el conjunto coolwasp, que incluye PhotoMate y otras herramientas de activos digitales.\n\nPara desarrollo a medida, consultoria o colaboracion, contacte conmigo."
+  },
+  "about.github_org": {
+    "other": "GitHub Organization"
+  },
+  "about.homepage": {
+    "other": "Sitio web"
+  },
+  "about.contact": {
+    "other": "Negocios y colaboracion"
+  }
+}

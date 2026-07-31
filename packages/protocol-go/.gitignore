@@ -1,0 +1,14 @@
+# Go
+*.exe
+*.test
+*.out
+coverage.out
+vendor/
+
+# IDE
+.idea/
+*.iml
+
+# Misc
+*.log
+.DS_Store

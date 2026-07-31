@@ -1,0 +1,16 @@
+{
+  "name": "photomate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "影伴 PhotoMate  monorepo",
+  "scripts": {
+    "test": "node scripts/test-protocol.mjs",
+    "test:discovery": "node scripts/test-discovery.mjs",
+    "test:transfer": "node scripts/test-transfer.mjs --server",
+    "test:all": "powershell -ExecutionPolicy Bypass -File scripts/run-integration-tests.ps1",
+    "dev:desktop": "npm run dev --prefix desktop",
+    "build:desktop": "npm run build:win --prefix desktop",
+    "build:android": "cd mobile && flutter build apk --release",
+    "build:all": "powershell -ExecutionPolicy Bypass -File scripts/build-all.ps1"
+  }
+}

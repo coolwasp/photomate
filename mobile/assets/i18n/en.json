@@ -1,0 +1,554 @@
+{
+  "app.name": {
+    "other": "PhotoMate"
+  },
+  "app.subtitle_line1": {
+    "other": "Safely transfer baby photos\nto your computer"
+  },
+  "app.tagline": {
+    "other": "Auto-connect on same WiFi · USB works too · 100% original quality"
+  },
+  "label.language": {
+    "other": "Language"
+  },
+  "setting.force_retransfer": {
+    "other": "Force re-transfer and overwrite"
+  },
+  "setting.force_retransfer_hint": {
+    "other": "When on, ignore the PC skip/index settings and re-upload, overwriting files on the PC. When off, follow the PC setting (default: do not re-transfer files already transferred even if deleted locally)."
+  },
+  "lang.system": {
+    "other": "Follow system"
+  },
+  "lang.en": {
+    "other": "English"
+  },
+  "lang.zh_Hans": {
+    "other": "简体中文"
+  },
+  "lang.zh_Hant": {
+    "other": "繁體中文"
+  },
+  "lang.es": {
+    "other": "Español"
+  },
+  "lang.ja": {
+    "other": "日本語"
+  },
+  "device.phone_default": {
+    "other": "My phone"
+  },
+  "device.pc_label": {
+    "other": "PC: {{.Name}}"
+  },
+  "device.pc_usb": {
+    "other": "PC (USB)"
+  },
+  "status.disconnected": {
+    "other": "Not connected"
+  },
+  "status.disconnected_hint": {
+    "other": "Make sure your phone and PC are on the same WiFi"
+  },
+  "status.discovering": {
+    "other": "Looking for PC..."
+  },
+  "status.discovering_hint": {
+    "other": "Searching automatically, please wait"
+  },
+  "status.connected": {
+    "other": "Connected"
+  },
+  "status.connected_hint": {
+    "other": "Ready to transfer"
+  },
+  "status.transferring": {
+    "other": "Transferring"
+  },
+  "status.transferring_hint": {
+    "other": "Do not close the app"
+  },
+  "status.usb_connected": {
+    "other": "USB connected"
+  },
+  "status.usb_connected_hint": {
+    "other": "Wired transfer mode"
+  },
+  "btn.transfer_log": {
+    "other": "Transfer log"
+  },
+  "btn.select_media": {
+    "other": "Select photos and videos"
+  },
+  "btn.one_tap_transfer": {
+    "other": "Transfer all"
+  },
+  "btn.one_tap_transfer_count": {
+    "other": "Transfer all ({{.Count}})"
+  },
+  "home.empty_album": {
+    "other": "No photos in your album yet"
+  },
+  "home.recent_files": {
+    "other": "Recent {{.Count}} files"
+  },
+  "home.loading_album": {
+    "other": "Loading album…"
+  },
+  "home.view_all": {
+    "other": "View all"
+  },
+  "home.incremental_dir": {
+    "other": "Incremental backup folder"
+  },
+  "home.pick_album": {
+    "other": "Please select an album"
+  },
+  "home.album_scan_only": {
+    "other": "{{.Count}} items · scan this folder only"
+  },
+  "home.incremental_backup": {
+    "other": "Incremental backup (new photos only)"
+  },
+  "home.resume_title": {
+    "other": "Incomplete upload detected ({{.Count}} files)"
+  },
+  "home.resume_hint": {
+    "other": "Tap \"Resume upload\" to continue manually and avoid auto-resume freezes"
+  },
+  "home.resuming": {
+    "other": "Resuming..."
+  },
+  "home.resume": {
+    "other": "Resume upload"
+  },
+  "home.discard": {
+    "other": "Discard"
+  },
+  "gallery.title": {
+    "other": "Select files to transfer"
+  },
+  "gallery.select_all": {
+    "other": "Select all in folder"
+  },
+  "gallery.deselect_all": {
+    "other": "Deselect all"
+  },
+  "gallery.no_albums": {
+    "other": "No albums found. Check photo permissions"
+  },
+  "gallery.loading_latest": {
+    "other": "Loading latest photos…"
+  },
+  "gallery.selected_all": {
+    "other": "All {{.Count}} in folder · {{.Size}}"
+  },
+  "gallery.selected": {
+    "other": "{{.Count}} selected · {{.Size}}"
+  },
+  "gallery.start_transfer": {
+    "other": "Start transfer"
+  },
+  "gallery.filter_all": {
+    "other": "All"
+  },
+  "gallery.filter_photo": {
+    "other": "Photos"
+  },
+  "gallery.filter_video": {
+    "other": "Videos"
+  },
+  "gallery.loading_album": {
+    "other": "Loading photos in \"{{.Name}}\"…"
+  },
+  "gallery.loaded_scroll": {
+    "other": "\"{{.Name}}\": {{.Count}} loaded · scroll for older photos"
+  },
+  "gallery.loaded_hint": {
+    "other": "{{.Count}} loaded · scroll for older photos"
+  },
+  "gallery.loaded_complete": {
+    "other": "\"{{.Name}}\": {{.Count}} loaded · newest first"
+  },
+  "gallery.load_more_hint": {
+    "other": "Scroll down to load older photos"
+  },
+  "media.select_day": {
+    "other": "Select this day"
+  },
+  "media.deselect_day": {
+    "other": "Deselect this day"
+  },
+  "album.pick_title": {
+    "other": "Select album"
+  },
+  "album.pick_hint": {
+    "other": "List is read dynamically from the system album API; folder names and counts may vary by device"
+  },
+  "album.items": {
+    "other": "{{.Count}} items"
+  },
+  "album.items_of_total": {
+    "other": "{{.Count}} items · {{.Total}} albums total"
+  },
+  "album.pick_folder": {
+    "other": "Tap to select a folder to transfer"
+  },
+  "album.cat_all": {
+    "other": "All photos"
+  },
+  "album.cat_all_sub": {
+    "other": "System \"All photos\" virtual album"
+  },
+  "album.cat_system": {
+    "other": "System albums"
+  },
+  "album.cat_system_sub": {
+    "other": "Camera, screenshots, downloads, etc."
+  },
+  "album.cat_app": {
+    "other": "App albums"
+  },
+  "album.cat_app_sub": {
+    "other": "Media saved by WeChat, QQ, etc."
+  },
+  "album.cat_other": {
+    "other": "Other albums"
+  },
+  "album.cat_other_sub": {
+    "other": "Other albums recognized by the system"
+  },
+  "album.all_photos": {
+    "other": "All photos"
+  },
+  "album.all_include": {
+    "other": "Includes all photos and videos on the phone"
+  },
+  "album.media_from_app": {
+    "other": "Media saved by apps"
+  },
+  "album.system_album": {
+    "other": "System albums"
+  },
+  "date.today": {
+    "other": "Today"
+  },
+  "date.yesterday": {
+    "other": "Yesterday"
+  },
+  "date.ymd_pattern": {
+    "other": "MMM d, y"
+  },
+  "transfer.scanning": {
+    "other": "Scanning for incremental backup"
+  },
+  "transfer.pending_count": {
+    "other": "{{.Count}} pending"
+  },
+  "transfer.comparing": {
+    "other": "Comparing with backed-up files..."
+  },
+  "transfer.current": {
+    "other": "Current: {{.Name}}"
+  },
+  "transfer.scan_progress": {
+    "other": "Progress {{.Checked}} / {{.Total}}"
+  },
+  "transfer.preparing": {
+    "other": "Preparing transfer..."
+  },
+  "transfer.verifying": {
+    "other": "Verifying files, please wait..."
+  },
+  "transfer.prepared": {
+    "other": "Prepared {{.Checked}} / {{.Total}} files"
+  },
+  "transfer.files_total": {
+    "other": "{{.Total}} files total"
+  },
+  "transfer.failed": {
+    "other": "Transfer failed"
+  },
+  "transfer.retry": {
+    "other": "Retry upload"
+  },
+  "transfer.paused": {
+    "other": "Paused"
+  },
+  "transfer.reconnecting": {
+    "other": "Waiting for PC to come back online…"
+  },
+  "transfer.backing_up": {
+    "other": "Backing up..."
+  },
+  "transfer.files_progress": {
+    "other": "Files {{.Done}} / {{.Total}}"
+  },
+  "transfer.uploading": {
+    "other": "Uploading: {{.Name}}"
+  },
+  "transfer.archive_dir": {
+    "other": "PC save folder: {{.Path}}"
+  },
+  "transfer.last_saved": {
+    "other": "Latest saved: {{.Path}}"
+  },
+  "transfer.recent_backed": {
+    "other": "Recently backed up"
+  },
+  "transfer.pause": {
+    "other": "Pause"
+  },
+  "transfer.resume": {
+    "other": "Resume"
+  },
+  "transfer.cancel": {
+    "other": "Cancel"
+  },
+  "transfer.view_log": {
+    "other": "View log"
+  },
+  "transfer.copy": {
+    "other": "Copy"
+  },
+  "transfer.copy_log": {
+    "other": "Copy log"
+  },
+  "transfer.copied": {
+    "other": "Transfer log copied to clipboard"
+  },
+  "transfer.no_log": {
+    "other": "No log to copy"
+  },
+  "transfer.cancel_title": {
+    "other": "Cancel transfer"
+  },
+  "transfer.cancel_body": {
+    "other": "Cancel this transfer?\nIncomplete .part files on the PC will be deleted; completed backups are unaffected."
+  },
+  "transfer.continue": {
+    "other": "Continue transfer"
+  },
+  "transfer.cancel_confirm": {
+    "other": "Cancel transfer"
+  },
+  "log.title": {
+    "other": "Transfer log"
+  },
+  "log.refresh": {
+    "other": "Refresh"
+  },
+  "log.copy_all": {
+    "other": "Copy all"
+  },
+  "log.clear": {
+    "other": "Clear"
+  },
+  "log.clear_title": {
+    "other": "Clear log"
+  },
+  "log.clear_body": {
+    "other": "Clear the transfer log? This cannot be undone."
+  },
+  "log.cancel": {
+    "other": "Cancel"
+  },
+  "log.cleared": {
+    "other": "Log cleared"
+  },
+  "log.empty": {
+    "other": "No transfer log yet"
+  },
+  "log.copied_lines": {
+    "other": "Copied {{.Count}} log lines"
+  },
+  "size.calc_on_transfer": {
+    "other": "Calculated during transfer"
+  },
+  "size.pending": {
+    "other": "Pending"
+  },
+  "notif.channel_name": {
+    "other": "Transfer notifications"
+  },
+  "notif.channel_desc": {
+    "other": "Photo and video transfer progress"
+  },
+  "scan.no_album": {
+    "other": "No scannable album found. Select an incremental backup folder first"
+  },
+  "scan.pick_first": {
+    "other": "Please select an incremental backup folder first"
+  },
+  "scan.scanning_named": {
+    "other": "Scanning \"{{.Name}}\"..."
+  },
+  "scan.scanning": {
+    "other": "Scanning…"
+  },
+  "scan.progress_pending": {
+    "other": "Scanning \"{{.Name}}\"… {{.Pending}} pending ({{.Checked}}/{{.Total}})"
+  },
+  "scan.quick": {
+    "other": "Quick check…"
+  },
+  "scan.quick_done": {
+    "other": "\"{{.Name}}\" quick check done ({{.Pending}})"
+  },
+  "scan.done_phase": {
+    "other": "Scan complete…"
+  },
+  "scan.done_photos": {
+    "other": "\"{{.Name}}\" scan done · {{.Pending}} new photos pending"
+  },
+  "scan.found": {
+    "other": "\"{{.Name}}\": {{.Pending}} pending · ({{.Checked}}/{{.Total}})"
+  },
+  "scan.ready": {
+    "other": "\"{{.Name}}\" scan done, preparing {{.Pending}} files..."
+  },
+  "scan.finished": {
+    "other": "\"{{.Name}}\" scan complete"
+  },
+  "scan.all_backed": {
+    "other": "\"{{.Name}}\" fully backed up, nothing to transfer"
+  },
+  "prep.connecting": {
+    "other": "Preparing 0 / {{.Count}}..."
+  },
+  "prep.start_connect": {
+    "other": "Connecting to PC…"
+  },
+  "err.no_readable": {
+    "other": "No readable files. Check permissions and try again"
+  },
+  "err.prep_fail": {
+    "other": "Prepare failed: cannot read files"
+  },
+  "err.connect_fail": {
+    "other": "Cannot connect to PC. Confirm same WiFi or USB debugging is enabled"
+  },
+  "err.connect_fail_v2": {
+    "other": "Cannot connect to PC v2 service. Ensure PhotoMate desktop is open (same WiFi or USB debugging authorized)"
+  },
+  "err.transfer_fail": {
+    "other": "Transfer failed: {{.Error}}"
+  },
+  "err.pc_no_confirm": {
+    "other": "PC did not confirm save. Please retry backup"
+  },
+  "err.already_on_pc": {
+    "other": "Already backed up on PC, no need to transfer again"
+  },
+  "err.resume_fail": {
+    "other": "Resume failed: cannot connect to PC"
+  },
+  "err.resume_gone": {
+    "other": "Resume failed: files to upload no longer exist"
+  },
+  "err.all_backed": {
+    "other": "All backed up, nothing to transfer"
+  },
+  "err.no_files": {
+    "other": "No files to upload (permissions or files may be missing)"
+  },
+  "transfer.resuming": {
+    "other": "Resuming upload..."
+  },
+  "transfer.reconnect_wait": {
+    "other": "PC disconnected, waiting to reconnect…"
+  },
+  "transfer.reconnect_wait_sec": {
+    "other": "Waiting for PC to come back online… ({{.Seconds}}s)"
+  },
+  "transfer.reconnected": {
+    "other": "Reconnected, resuming transfer…"
+  },
+  "common.cancel": {
+    "other": "Cancel"
+  },
+  "common.ok": {
+    "other": "OK"
+  },
+  "btn.log": {
+    "other": "Transfer log"
+  },
+  "btn.refresh": {
+    "other": "Refresh"
+  },
+  "btn.close": {
+    "other": "Close"
+  },
+  "btn.got_it": {
+    "other": "OK"
+  },
+  "settings.title": {
+    "other": "Settings"
+  },
+  "settings.section_transfer": {
+    "other": "Transfer"
+  },
+  "settings.section_general": {
+    "other": "General"
+  },
+  "settings.section_about": {
+    "other": "About"
+  },
+  "settings.about_photomate": {
+    "other": "About PhotoMate"
+  },
+  "settings.about_author": {
+    "other": "About the author"
+  },
+  "settings.check_update": {
+    "other": "Check for updates"
+  },
+  "settings.check_update_sub": {
+    "other": "Open GitHub for the latest release"
+  },
+  "settings.check_update_hint": {
+    "other": "Current version {{.Version}}. Check the opened page for updates."
+  },
+  "settings.oss_licenses": {
+    "other": "Open-source licenses"
+  },
+  "settings.oss_licenses_sub": {
+    "other": "View third-party open-source licenses"
+  },
+  "settings.version": {
+    "other": "Version {{.Version}}"
+  },
+  "settings.version_loading": {
+    "other": "Loading version…"
+  },
+  "settings.open_link_failed": {
+    "other": "Could not open link"
+  },
+  "settings.email_copied": {
+    "other": "Email copied to clipboard"
+  },
+  "about.photomate_intro": {
+    "other": "PhotoMate is a local photo/video backup tool. Transfer originals from your phone to your PC safely—no cloud, no compression."
+  },
+  "about.photomate_features": {
+    "other": "• Auto-connect on the same Wi-Fi; Android also supports USB\n• One-tap incremental backup for new photos only\n• Resume transfers; originals archived by year/month on PC\n• Local transfer · No cloud · Original quality"
+  },
+  "about.photomate_legalese": {
+    "other": "Copyright (c) 2026 coolwasp"
+  },
+  "about.oss_summary": {
+    "other": "PhotoMate is built with Flutter and other open-source components. Tap Open-source licenses above for the full third-party license list."
+  },
+  "about.author_body": {
+    "other": "coolwasp is my online identity and open-source brand.\n\nI maintain the coolwasp open-source suite, including PhotoMate and other tools for producing and managing digital assets.\n\nFor custom development, consulting, or collaboration, please get in touch."
+  },
+  "about.github_org": {
+    "other": "GitHub Organization"
+  },
+  "about.homepage": {
+    "other": "Homepage"
+  },
+  "about.contact": {
+    "other": "Business & collaboration"
+  }
+}
