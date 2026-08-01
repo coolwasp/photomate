@@ -176,3 +176,8 @@ temp/
 !default.mode2v3
 *.perspectivev3
 !default.perspectivev3
+
+# ----- 不入库的用户/营销文档（本地可保留，勿提交）-----
+docs/营销简介-数字营销版.md
+docs/用户手册-宝妈极简版.md
+docs/用户操作手册.md
