@@ -95,3 +95,6 @@ Details in [mobile/README.md](mobile/README.md).
 ## License
 
 This project is released under the [MIT License](LICENSE).
+The MIT‑license applies only to source code.
+The coolwasp logo, PhotoMate (影伴) logo, project names are trademarks, not licensed under MIT.
+You may not use these trademarks without prior written permission.

@@ -32,13 +32,13 @@ func (a *Application) showLogDialog() {
 		logView.SetText(text)
 	}
 
-	refreshBtn := widget.NewButton(i18n.T("btn.refresh"), refresh)
-	openFileBtn := widget.NewButton(i18n.T("btn.open_file"), func() {
+	refreshBtn := NewPrimaryFancyButton(i18n.T("btn.refresh"), refresh)
+	openFileBtn := NewFancyButton(i18n.T("btn.open_file"), func() {
 		if err := logx.OpenFile(); err != nil {
 			dialog.ShowError(err, a.window)
 		}
 	})
-	openFolderBtn := widget.NewButton(i18n.T("btn.open_log_dir"), func() {
+	openFolderBtn := NewFancyButton(i18n.T("btn.open_log_dir"), func() {
 		if err := logx.OpenFolder(); err != nil {
 			dialog.ShowError(err, a.window)
 		}

@@ -1,7 +1,5 @@
 package app
 
-
-
 // refreshWindowLayout 仅用于启动时初始布局；运行期尺寸变化不再触发 Refresh。
 
 func (a *Application) refreshWindowLayout() {
@@ -23,5 +21,3 @@ func (a *Application) refreshWindowLayout() {
 	}
 
 }
-
-

@@ -23,7 +23,7 @@ func primaryScreenPixels() (width, height int) {
 	if w <= 0 || h <= 0 {
 		getSystemMetrics := user32.NewProc("GetSystemMetrics")
 		sw, _, _ := getSystemMetrics.Call(0) // SM_CXSCREEN
-		sh, _, _ := getSystemMetrics.Call(1)  // SM_CYSCREEN
+		sh, _, _ := getSystemMetrics.Call(1) // SM_CYSCREEN
 		w = int(sw)
 		h = int(sh)
 	}

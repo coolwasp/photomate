@@ -47,3 +47,18 @@ app.*.map.json
 /build/symbols/
 *.aab
 *.apk
+
+# Privacy / secrets (defense in depth; also covered by root .gitignore)
+**/key.properties
+**/keystore.properties
+**/signing.properties
+**/*.jks
+**/*.keystore
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+**/api_keys.dart
+**/*.p8
+**/AuthKey_*.p8
+.env
+.env.*

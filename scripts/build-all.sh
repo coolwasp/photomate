@@ -40,7 +40,12 @@ if command -v flutter &>/dev/null; then
   cd mobile
   flutter pub get
   flutter build apk --release
-  echo "  APK: mobile/build/app/outputs/flutter-apk/app-release.apk"
+  if [[ -f build/app/outputs/flutter-apk/app-release.apk ]]; then
+    cp -f build/app/outputs/flutter-apk/app-release.apk ../desktop-go/photomate.apk
+    echo "  APK: desktop-go/photomate.apk"
+  else
+    echo "  APK: mobile/build/app/outputs/flutter-apk/app-release.apk"
+  fi
   cd ..
 else
   echo "  ⚠️  Flutter 未安装，跳过"

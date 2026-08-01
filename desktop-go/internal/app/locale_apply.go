@@ -17,16 +17,13 @@ type uiRefs struct {
 	footerCopyright           *widget.Label
 	footerContact             *widget.Label
 	footerTagline             *widget.Label
-	langLabel                 *widget.Label
-	networkBtn                *widget.Button
-	logBtn                    *widget.Button
-	openBtn                   *widget.Button
-	changeBtn                 *widget.Button
+	networkBtn                *FancyButton
+	logBtn                    *FancyButton
+	settingsBtn               *FancyButton
+	openBtn                   *FancyButton
+	changeBtn                 *FancyButton
 	retransferCheck           *widget.Check
 	retransferHint            *widget.Label
-	installBtn                *widget.Button
-	logBtnFooter              *widget.Button
-	aboutBtn                  *widget.Button
 }
 
 type progressSnap struct {
@@ -64,34 +61,22 @@ func (a *Application) applyLocale() {
 			a.refs.footerTagline.Hide()
 		}
 	}
-	if a.refs.langLabel != nil {
-		a.refs.langLabel.SetText(i18n.T("label.language"))
-	}
-
-	setBtn := func(b *widget.Button, key string) {
+	setBtn := func(b *FancyButton, key string) {
 		if b != nil {
 			b.SetText(i18n.T(key))
 		}
 	}
 	setBtn(a.refs.networkBtn, "btn.network")
 	setBtn(a.refs.logBtn, "btn.log")
+	setBtn(a.refs.settingsBtn, "btn.settings")
 	setBtn(a.refs.openBtn, "btn.open_folder")
 	setBtn(a.refs.changeBtn, "btn.change_path")
-	setBtn(a.refs.installBtn, "btn.install_app")
-	setBtn(a.refs.logBtnFooter, "btn.log")
-	setBtn(a.refs.aboutBtn, "btn.about")
 	if a.refs.retransferCheck != nil {
 		a.refs.retransferCheck.Text = i18n.T("setting.retransfer_if_deleted")
 		a.refs.retransferCheck.Refresh()
 	}
 	if a.refs.retransferHint != nil {
 		a.refs.retransferHint.SetText(i18n.T("setting.retransfer_if_deleted_hint"))
-	}
-
-	if a.langSelect != nil {
-		a.langSelect.Options = i18n.Labels()
-		a.langSelect.SetSelected(i18n.SelectedLabel())
-		a.langSelect.Refresh()
 	}
 
 	a.ui.status = ""

@@ -31,6 +31,9 @@
   "btn.open_apk_dir": { "other": "Abrir carpeta APK" },
   "btn.got_it": { "other": "Entendido" },
   "btn.about": { "other": "Acerca de" },
+  "btn.settings": { "other": "Ajustes" },
+  "dialog.settings.title": { "other": "Ajustes" },
+  "dialog.settings.intro": { "other": "Instalar app movil, registro, acerca de e idioma" },
   "dialog.about.intro": { "other": "Informacion sobre PhotoMate y el autor" },
   "settings.about_photomate": { "other": "Acerca de PhotoMate" },
   "settings.about_author": { "other": "Sobre el autor" },
@@ -48,6 +51,7 @@
   "about.homepage": { "other": "Sitio web" },
   "about.contact": { "other": "Negocios y colaboracion" },
   "tray.show_window": { "other": "Mostrar ventana" },
+  "tray.about": { "other": "Acerca de" },
   "tray.quit": { "other": "Salir de PhotoMate" },
   "footer.copyright": { "other": "Copyright (c) 2026 coolwasp" },
   "footer.contact": { "other": "WeChat: hf13935656 · Email: coolwasp@gmail.com" },
@@ -126,7 +130,7 @@
   "dialog.install.no_apk": { "other": "APK no encontrado" },
   "dialog.install.manual_copy": { "other": "También puede copiar el APK a la carpeta indicada y reabrir esta ventana." },
   "dialog.install.steps": {
-    "other": "1. Teléfono y PC en la misma WiFi\n2. Escanee con cámara o WeChat\n3. Descargue app-release.apk e instale\n4. Si está bloqueado, permita fuentes desconocidas"
+    "other": "1. Teléfono y PC en la misma WiFi\n2. Escanee con cámara o WeChat\n3. Descargue photomate.apk e instale\n4. Si está bloqueado, permita fuentes desconocidas"
   },
   "dialog.install.size": { "other": "Tamaño APK: {{.Size}}\n{{.URL}}" },
   "dialog.install.qr_failed": { "other": "Error al generar código QR" },

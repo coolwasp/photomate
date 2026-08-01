@@ -34,6 +34,12 @@ func (a *Application) refreshTrayMenu() {
 		fyne.NewMenuItem(i18n.T("tray.show_window"), func() {
 			a.showMainWindow()
 		}),
+		fyne.NewMenuItem(i18n.T("tray.about"), func() {
+			fyne.Do(func() {
+				a.showMainWindow()
+				a.showAboutMenuDialog()
+			})
+		}),
 		fyne.NewMenuItemSeparator(),
 		quit,
 	)
@@ -43,8 +49,10 @@ func (a *Application) refreshTrayMenu() {
 func (a *Application) showMainWindow() {
 	fyne.Do(func() {
 		a.window.Show()
+		a.window.SetIcon(appIconResource())
 		a.window.RequestFocus()
 		// 勿 Resize/Center：与任务栏恢复后立即最大化冲突会卡死
+		a.applyNativeWindowIcon()
 	})
 }
 

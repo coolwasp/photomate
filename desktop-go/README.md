@@ -55,7 +55,7 @@ cd ..
 
 Output: `desktop-go/PhotoMate.exe`
 
-Place `app-release.apk` next to the executable to enable **Install mobile app** (QR download).
+Place `photomate.apk` next to the executable to enable **Install mobile app** (QR URL: `http://<pc-ip>:52891/photomate.apk`).
 
 ### Run
 

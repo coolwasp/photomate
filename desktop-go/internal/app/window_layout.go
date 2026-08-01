@@ -1,22 +1,15 @@
 package app
 
-
-
 import (
-
 	"fyne.io/fyne/v2"
-
 )
 
-
-
 const (
+	windowPrefWidth float32 = 880
 
-	windowPrefWidth        float32 = 880
+	windowPrefHeight float32 = 640
 
-	windowPrefHeight       float32 = 640
-
-	windowScreenFrac       float32 = 0.90
+	windowScreenFrac float32 = 0.90
 
 	windowChromePhysicalPx float32 = 56 // 标题栏+边框（物理像素）
 
@@ -24,27 +17,19 @@ const (
 
 )
 
-
-
 // cappedHeightLayout 限制上报的 MinSize 高度，避免 Fyne 按内容最小高度把窗口撑出屏幕。
 
 // maxHeight 为固定值（构建时缓存），禁止在 MinSize 热路径做系统调用。
 
 type cappedHeightLayout struct {
-
 	maxHeight float32
-
 }
-
-
 
 func newCappedHeightLayout(maxHeight float32) *cappedHeightLayout {
 
 	return &cappedHeightLayout{maxHeight: maxHeight}
 
 }
-
-
 
 func (l *cappedHeightLayout) MinSize(objects []fyne.CanvasObject) fyne.Size {
 
@@ -66,8 +51,6 @@ func (l *cappedHeightLayout) MinSize(objects []fyne.CanvasObject) fyne.Size {
 
 }
 
-
-
 func (l *cappedHeightLayout) Layout(objects []fyne.CanvasObject, size fyne.Size) {
 
 	if len(objects) == 0 {
@@ -81,8 +64,6 @@ func (l *cappedHeightLayout) Layout(objects []fyne.CanvasObject, size fyne.Size)
 	objects[0].Move(fyne.NewPos(0, 0))
 
 }
-
-
 
 func contentHeightLimit(screenHeightPx int, scale float32) float32 {
 
@@ -110,8 +91,6 @@ func contentHeightLimit(screenHeightPx int, scale float32) float32 {
 
 }
 
-
-
 func needsCompactLayout() bool {
 
 	_, sh := primaryScreenPixels()
@@ -127,8 +106,6 @@ func needsCompactLayout() bool {
 	return contentHeightLimit(sh, scale) < compactHeightThreshold
 
 }
-
-
 
 // cachedMaxContentHeight 启动时算一次；勿在 Layout/MinSize 中反复探测屏幕。
 
@@ -156,8 +133,6 @@ func (a *Application) cachedMaxContentHeight() float32 {
 
 }
 
-
-
 func (a *Application) windowContentScale() float32 {
 
 	// 运行期（含最大化布局）勿调用 SystemScaleForWindow，易与 GLFW 事件重入卡死
@@ -172,8 +147,6 @@ func (a *Application) windowContentScale() float32 {
 
 }
 
-
-
 func (a *Application) fitWindowToScreen() {
 
 	if a.window == nil || a.rootContent == nil {
@@ -182,15 +155,11 @@ func (a *Application) fitWindowToScreen() {
 
 	}
 
-
-
 	scale := a.windowContentScale()
 
 	min := a.rootContent.MinSize()
 
 	sw, _ := primaryScreenPixels()
-
-
 
 	maxW := float32(sw) / scale * windowScreenFrac
 
@@ -208,8 +177,6 @@ func (a *Application) fitWindowToScreen() {
 
 	}
 
-
-
 	prefW := windowPrefWidth
 
 	if a.compactUI {
@@ -222,8 +189,6 @@ func (a *Application) fitWindowToScreen() {
 
 	h := fyne.Min(fyne.Max(fyne.Min(windowPrefHeight, maxH), min.Height), maxH)
 
-
-
 	a.window.SetFixedSize(false)
 
 	a.window.Resize(fyne.NewSize(w, h))
@@ -233,5 +198,3 @@ func (a *Application) fitWindowToScreen() {
 	// 故意不 Refresh：Resize 已触发布局；再 Refresh 易在恢复/最大化时卡死
 
 }
-
-

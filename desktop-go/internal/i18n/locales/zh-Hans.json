@@ -31,6 +31,9 @@
   "btn.open_apk_dir": { "other": "打开安装包目录" },
   "btn.got_it": { "other": "知道了" },
   "btn.about": { "other": "关于" },
+  "btn.settings": { "other": "设置" },
+  "dialog.settings.title": { "other": "设置" },
+  "dialog.settings.intro": { "other": "安装手机端、查看日志、关于与语言" },
   "dialog.about.intro": { "other": "了解影伴产品与作者信息" },
   "settings.about_photomate": { "other": "关于影伴" },
   "settings.about_author": { "other": "关于作者" },
@@ -48,6 +51,7 @@
   "about.homepage": { "other": "个人主页" },
   "about.contact": { "other": "商务与合作" },
   "tray.show_window": { "other": "显示主窗口" },
+  "tray.about": { "other": "关于" },
   "tray.quit": { "other": "退出影伴" },
   "footer.copyright": { "other": "Copyright (c) 2026 coolwasp" },
   "footer.contact": { "other": "微信号：hf13935656 · 电子邮件：coolwasp@gmail.com" },
@@ -126,7 +130,7 @@
   "dialog.install.no_apk": { "other": "未找到手机安装包" },
   "dialog.install.manual_copy": { "other": "您也可以手动将 APK 复制到上述目录后重新打开本窗口。" },
   "dialog.install.steps": {
-    "other": "1. 手机与电脑连接同一 WiFi\n2. 用相机或微信扫描二维码\n3. 浏览器下载 app-release.apk 并安装\n4. 若提示「未知来源」，请在设置中允许安装"
+    "other": "1. 手机与电脑连接同一 WiFi\n2. 用相机或微信扫描二维码\n3. 浏览器下载 photomate.apk 并安装\n4. 若提示「未知来源」，请在设置中允许安装"
   },
   "dialog.install.size": { "other": "安装包大小：{{.Size}}\n{{.URL}}" },
   "dialog.install.qr_failed": { "other": "二维码生成失败" },

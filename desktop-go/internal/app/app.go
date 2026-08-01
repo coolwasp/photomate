@@ -47,28 +47,27 @@ type Application struct {
 	usb        *usb.Service
 	apk        *apkserver.Service
 
-	statusLabel     *widget.Label
-	progressBar     *widget.ProgressBar
-	progressLabel   *widget.Label
-	fileCountLabel  *widget.Label
-	progressPanel   *fyne.Container
-	archivePath     *widget.Label
-	archiveMeta     *widget.Label
-	adbLabel        *widget.Label
+	statusLabel         *widget.Label
+	progressBar         *widget.ProgressBar
+	progressLabel       *widget.Label
+	fileCountLabel      *widget.Label
+	progressPanel       *fyne.Container
+	archivePath         *widget.Label
+	archiveMeta         *widget.Label
+	adbLabel            *widget.Label
 	networkSummaryLabel *widget.Label
-	langSelect          *widget.Select
 	refs                uiRefs
 	rootContent         *fyne.Container
 	firewallStatus      firewall.Status
-	lastAdb         adb.Diagnostics
-	connectedByID   map[string]string
-	discoveredByID  map[string]string
-	isTransferring  bool
-	progressMounted bool
-	compactUI         bool
-	layoutRefreshing  bool // 防止启动布局 Refresh 重入
-	centerMinHeight   float32
-	traySupported     bool
+	lastAdb             adb.Diagnostics
+	connectedByID       map[string]string
+	discoveredByID      map[string]string
+	isTransferring      bool
+	progressMounted     bool
+	compactUI           bool
+	layoutRefreshing    bool // 防止启动布局 Refresh 重入
+	centerMinHeight     float32
+	traySupported       bool
 	// 手机经 USB(127.0.0.1) 探活/握手成功后，在此期限内强制 UI 显示 USB 就绪
 	usbPathConfirmedUntil time.Time
 
@@ -80,11 +79,11 @@ type uiCache struct {
 	adb            string
 	networkSummary string
 	firewall       string
-	progress    float64
-	progressTxt string
-	fileCount   string
-	archiveMeta string
-	snap        progressSnap
+	progress       float64
+	progressTxt    string
+	fileCount      string
+	archiveMeta    string
+	snap           progressSnap
 }
 
 func Run() {
@@ -93,9 +92,10 @@ func Run() {
 	}
 
 	a := app.NewWithID("com.photomate.desktop")
-	a.SetIcon(appIconResource())
+	icon := appIconResource()
+	a.SetIcon(icon)
 	w := a.NewWindow("PhotoMate")
-	w.SetIcon(appIconResource())
+	w.SetIcon(icon)
 
 	ctx, cancel := context.WithCancel(context.Background())
 	app := &Application{
@@ -126,6 +126,9 @@ func Run() {
 		app.quitApp()
 	})
 	w.Show()
+	// Show 后再设一次图标，确保任务栏使用应用图标而非默认图标
+	w.SetIcon(icon)
+	app.applyNativeWindowIcon()
 	app.fitWindowToScreen()
 	a.Run()
 }
@@ -275,11 +278,14 @@ func (a *Application) buildUI() {
 	a.ui.archiveMeta = a.formatArchiveMeta()
 
 	a.refs.hintTransfer = hintLabel(i18n.T("hint.transfer"), a.compactUI)
-	a.refs.networkBtn = widget.NewButton(i18n.T("btn.network"), func() {
+	a.refs.networkBtn = NewFancyButton(i18n.T("btn.network"), func() {
 		a.showNetworkDialog()
 	})
-	a.refs.logBtn = widget.NewButton(i18n.T("btn.log"), func() {
+	a.refs.logBtn = NewFancyButton(i18n.T("btn.log"), func() {
 		a.showLogDialog()
+	})
+	a.refs.settingsBtn = NewPrimaryFancyButton(i18n.T("btn.settings"), func() {
+		a.showSettingsDialog()
 	})
 
 	transferBody := buildTransferBody(
@@ -288,14 +294,14 @@ func (a *Application) buildUI() {
 		a.adbLabel,
 		a.refs.hintTransfer,
 		a.progressPanel,
-		buttonRowRight(a.refs.networkBtn, a.refs.logBtn),
+		buttonRowRight(a.refs.networkBtn, a.refs.logBtn, a.refs.settingsBtn),
 	)
 	a.refs.transferCard = sectionCard(i18n.T("section.transfer"), transferBody, a.compactUI)
 
-	a.refs.openBtn = widget.NewButton(i18n.T("btn.open_folder"), func() {
+	a.refs.openBtn = NewFancyButton(i18n.T("btn.open_folder"), func() {
 		a.openFolder(a.archive.Root())
 	})
-	a.refs.changeBtn = widget.NewButton(i18n.T("btn.change_path"), func() {
+	a.refs.changeBtn = NewFancyButton(i18n.T("btn.change_path"), func() {
 		a.showFolderPicker(func(uri fyne.ListableURI, err error) {
 			if err != nil || uri == nil {
 				return
@@ -330,25 +336,6 @@ func (a *Application) buildUI() {
 		a.compactUI,
 	)
 
-	a.refs.installBtn = widget.NewButton(i18n.T("btn.install_app"), func() {
-		a.showInstallDialog()
-	})
-	a.refs.logBtnFooter = widget.NewButton(i18n.T("btn.log"), func() {
-		a.showLogDialog()
-	})
-	a.refs.aboutBtn = widget.NewButton(i18n.T("btn.about"), func() {
-		a.showAboutMenuDialog()
-	})
-
-	a.langSelect = widget.NewSelect(i18n.Labels(), func(label string) {
-		tag := i18n.TagForLabel(label)
-		if tag == i18n.PreferenceTag() {
-			return
-		}
-		a.setLanguage(tag)
-	})
-	a.langSelect.SetSelected(i18n.SelectedLabel())
-
 	a.centerMinHeight = a.refs.transferCard.MinSize().Height +
 		a.refs.archiveCard.MinSize().Height +
 		widget.NewSeparator().MinSize().Height + 8
@@ -359,7 +346,7 @@ func (a *Application) buildUI() {
 		a.refs.transferCard,
 		a.refs.archiveCard,
 	)
-	footer := buildFooter(a.refs.installBtn, a.refs.logBtnFooter, a.refs.aboutBtn, a.langSelect, &a.refs, a.compactUI)
+	footer := buildFooter(&a.refs, a.compactUI)
 
 	// 横幅固定顶部，传输/备份在横幅下方固定布局（无滚动条）
 	body := container.NewPadded(container.NewBorder(
@@ -729,4 +716,3 @@ func clampProgress(p float64) float64 {
 	}
 	return p
 }
-

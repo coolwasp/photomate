@@ -31,6 +31,9 @@
   "btn.open_apk_dir": { "other": "APK フォルダを開く" },
   "btn.got_it": { "other": "OK" },
   "btn.about": { "other": "情報" },
+  "btn.settings": { "other": "設定" },
+  "dialog.settings.title": { "other": "設定" },
+  "dialog.settings.intro": { "other": "モバイルインストール・転送ログ・情報・言語" },
   "dialog.about.intro": { "other": "影伴と作者について" },
   "settings.about_photomate": { "other": "影伴について" },
   "settings.about_author": { "other": "作者について" },
@@ -48,6 +51,7 @@
   "about.homepage": { "other": "個人サイト" },
   "about.contact": { "other": "ビジネス・協業" },
   "tray.show_window": { "other": "ウィンドウを表示" },
+  "tray.about": { "other": "情報" },
   "tray.quit": { "other": "PhotoMate を終了" },
   "footer.copyright": { "other": "Copyright (c) 2026 coolwasp" },
   "footer.contact": { "other": "WeChat: hf13935656 · Email: coolwasp@gmail.com" },
@@ -126,7 +130,7 @@
   "dialog.install.no_apk": { "other": "APK が見つかりません" },
   "dialog.install.manual_copy": { "other": "APK を上記フォルダにコピーして、このウィンドウを再度開くこともできます。" },
   "dialog.install.steps": {
-    "other": "1. スマホと PC を同じ WiFi に接続\n2. カメラまたは WeChat でスキャン\n3. ブラウザで app-release.apk をダウンロードしてインストール\n4. ブロックされた場合は設定で不明なソースを許可"
+    "other": "1. スマホと PC を同じ WiFi に接続\n2. カメラまたは WeChat でスキャン\n3. ブラウザで photomate.apk をダウンロードしてインストール\n4. ブロックされた場合は設定で不明なソースを許可"
   },
   "dialog.install.size": { "other": "APK サイズ：{{.Size}}\n{{.URL}}" },
   "dialog.install.qr_failed": { "other": "QR コードの生成に失敗" },

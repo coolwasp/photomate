@@ -31,6 +31,9 @@
   "btn.open_apk_dir": { "other": "Open APK folder" },
   "btn.got_it": { "other": "OK" },
   "btn.about": { "other": "About" },
+  "btn.settings": { "other": "Settings" },
+  "dialog.settings.title": { "other": "Settings" },
+  "dialog.settings.intro": { "other": "Install mobile app, transfer log, about, and language" },
   "dialog.about.intro": { "other": "Learn about PhotoMate and the author" },
   "settings.about_photomate": { "other": "About PhotoMate" },
   "settings.about_author": { "other": "About the author" },
@@ -48,6 +51,7 @@
   "about.homepage": { "other": "Homepage" },
   "about.contact": { "other": "Business & collaboration" },
   "tray.show_window": { "other": "Show window" },
+  "tray.about": { "other": "About" },
   "tray.quit": { "other": "Quit PhotoMate" },
   "footer.copyright": { "other": "Copyright (c) 2026 coolwasp" },
   "footer.contact": { "other": "WeChat: hf13935656 · Email: coolwasp@gmail.com" },
@@ -126,7 +130,7 @@
   "dialog.install.no_apk": { "other": "APK not found" },
   "dialog.install.manual_copy": { "other": "You can also copy the APK to the folder above and reopen this window." },
   "dialog.install.steps": {
-    "other": "1. Connect phone and PC to the same WiFi\n2. Scan with camera or WeChat\n3. Download app-release.apk in browser and install\n4. If blocked, allow installs from unknown sources in settings"
+    "other": "1. Connect phone and PC to the same WiFi\n2. Scan with camera or WeChat\n3. Download photomate.apk in browser and install\n4. If blocked, allow installs from unknown sources in settings"
   },
   "dialog.install.size": { "other": "APK size: {{.Size}}\n{{.URL}}" },
   "dialog.install.qr_failed": { "other": "Failed to generate QR code" },

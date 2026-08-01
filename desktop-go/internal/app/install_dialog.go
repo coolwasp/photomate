@@ -34,7 +34,7 @@ func (a *Application) showInstallDialog() {
 		)
 	}
 
-	actions := widget.NewButton(i18n.T("btn.open_apk_dir"), func() {
+	actions := NewPrimaryFancyButton(i18n.T("btn.open_apk_dir"), func() {
 		a.openFolder(info.APKDir)
 	})
 

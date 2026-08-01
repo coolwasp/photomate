@@ -6,32 +6,66 @@
 # ----- 密钥 / 证书 / 环境变量（最高优先级）-----
 .env
 .env.*
+.envrc
 !.env.example
 !.env.*.example
 secrets/
+**/secrets/
 **/credentials.json
+**/*credentials*.json
 **/service-account*.json
 **/google-services.json
 **/GoogleService-Info.plist
+**/firebase_options.dart
+!**/firebase_options.dart.example
+**/api_keys.dart
+!**/api_keys.dart.example
+**/token.json
+**/tokens.json
+**/*-token.json
+**/*_token.json
+**/auth.json
+**/.npmrc
+**/.yarnrc.yml
+.sentryclirc
+
+# Android / Java 签名
 **/*.jks
 **/*.keystore
 **/key.properties
+**/keystore.properties
+**/signing.properties
+**/secret.properties
+**/secrets.properties
 !**/key.properties.example
+
+# 证书 / 私钥 / Apple 推送与描述文件
 **/*.pem
 **/*.p12
 **/*.pfx
+**/*.p8
+**/AuthKey_*.p8
 **/*.mobileprovision
+**/*.provisionprofile
 **/*.snk
 **/id_rsa
 **/id_rsa.pub
 **/id_ed25519
 **/id_ed25519.pub
+**/private.key
+**/private_key*
 *.secret
 *.secrets
+
+# ADB 用户密钥（含设备授权信息）
+**/adbkey
+**/adbkey.pub
 
 # ----- 本机 SDK / 路径配置 -----
 **/local.properties
 **/Local.properties
+.photomate/
+**/.photomate/
 
 # ----- 构建与分发产物 -----
 dist/
@@ -107,8 +141,16 @@ desktop-go/PhotoMate.exe
 desktop-go/*.exe
 *.test
 vendor/
+*.syso
+**/rsrc_windows_*.syso
+desktop-go/cmd/photomate/app_icon.ico
 
-# ----- 桌面端运行时数据（工作目录旁，含用户路径）-----
+# 本机解压的 Android platform-tools（体积大且与机器相关；保留说明文件）
+desktop-go/tools/platform-tools/**
+!desktop-go/tools/platform-tools/README.txt
+!desktop-go/tools/platform-tools/README.md
+
+# ----- 桌面端 / 用户运行时数据（含路径、同步索引、日志）-----
 desktop-go/config.json
 desktop-go/*.db
 desktop-go/*.db-journal
@@ -118,8 +160,15 @@ desktop-go/data/
 desktop-go/logs/
 desktop-go/*.log
 **/syncindex.db
+**/*.sqlite
+**/*.sqlite3
+**/*.bolt
+dump.rdb
 **/.photomate_resume.json
 .photomate_resume.json
+hs_err_pid*
+replay_pid*
+*.hprof
 
 # ----- IDE / 编辑器 -----
 .idea/
@@ -135,6 +184,7 @@ desktop-go/*.log
 .cursor/logs/
 .cursor/*.db
 .cursor/workspace.json
+.cursor/**/agent-transcripts/
 .cursorGrowth/
 !.cursor/rules/
 !.cursor/rules/*.mdc

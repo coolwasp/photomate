@@ -36,7 +36,7 @@ func (a *Application) showNetworkDialog() {
 	}
 
 	usbDetailLabel := wrappedLabel(formatAdbDetail(a.lastAdb))
-	usbRefreshBtn := widget.NewButton(i18n.T("btn.restart_adb"), func() {
+	usbRefreshBtn := NewFancyButton(i18n.T("btn.restart_adb"), func() {
 		a.refreshUsbNow()
 		usbDetailLabel.SetText(formatAdbDetail(a.lastAdb))
 	})

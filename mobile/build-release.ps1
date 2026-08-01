@@ -86,20 +86,21 @@ $OutDir = Join-Path $Root "dist"
 New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 
 $Stamp = Get-Date -Format "yyyyMMdd-HHmmss"
-$NamedApk = Join-Path $OutDir "PhotoMate-$VersionName+$VersionCode-$Stamp.apk"
-$DistApk = Join-Path $OutDir "app-release.apk"
+$NamedApk = Join-Path $OutDir "photomate-$VersionName+$VersionCode-$Stamp.apk"
+$DistApk = Join-Path $OutDir "photomate.apk"
 
 Copy-Item -Force $SrcApk $NamedApk
 Copy-Item -Force $SrcApk $DistApk
 
 $DesktopCandidates = @(
+    (Join-Path $Root "..\desktop-go"),
     (Join-Path $Root "..\desktop-go\dist"),
     (Join-Path $Root "..\desktop-go\build"),
     (Join-Path $Root "..\dist")
 )
 foreach ($dir in $DesktopCandidates) {
     if (Test-Path $dir) {
-        $dest = Join-Path $dir "app-release.apk"
+        $dest = Join-Path $dir "photomate.apk"
         Copy-Item -Force $SrcApk $dest
         Write-Host "Synced: $dest"
     }
@@ -160,7 +161,7 @@ if (-not $NoObfuscate) {
 Write-Host "================================"
 Write-Host ""
 Write-Host "Distribute:" -ForegroundColor Cyan
-Write-Host "  Sideload / desktop QR install : dist\app-release.apk"
+Write-Host "  Sideload / desktop QR install : dist\photomate.apk"
 Write-Host "  Google Play                   : .\build-release.ps1 -Aab"
 Write-Host "  Bump version                  : edit pubspec.yaml version"
 

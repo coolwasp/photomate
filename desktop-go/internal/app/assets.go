@@ -4,6 +4,7 @@ import (
 	"bytes"
 	_ "embed"
 	"image"
+	"image/draw"
 	_ "image/png"
 
 	"fyne.io/fyne/v2"
@@ -12,14 +13,35 @@ import (
 //go:embed assets/app_icon.png
 var appIconPNG []byte
 
+//go:embed assets/app_icon.ico
+var appIconICO []byte
+
 //go:embed assets/photomate_banner.png
 var bannerPNG []byte
 
 //go:embed assets/photomate_banner_bg.png
 var bannerBgPNG []byte
 
+var cachedAppIcon fyne.Resource
+
 func appIconResource() fyne.Resource {
-	return fyne.NewStaticResource("app_icon.png", appIconPNG)
+	if cachedAppIcon != nil {
+		return cachedAppIcon
+	}
+	// 确保为 RGBA，避免索引色 PNG 导致 Windows/GLFW 任务栏图标异常
+	img, _, err := image.Decode(bytes.NewReader(appIconPNG))
+	if err == nil {
+		bounds := img.Bounds()
+		rgba := image.NewNRGBA(bounds)
+		draw.Draw(rgba, bounds, img, bounds.Min, draw.Src)
+		var buf bytes.Buffer
+		if err := encodePNG(&buf, rgba); err == nil {
+			cachedAppIcon = fyne.NewStaticResource("app_icon.png", buf.Bytes())
+			return cachedAppIcon
+		}
+	}
+	cachedAppIcon = fyne.NewStaticResource("app_icon.png", appIconPNG)
+	return cachedAppIcon
 }
 
 func bannerResource() fyne.Resource {

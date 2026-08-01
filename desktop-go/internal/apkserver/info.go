@@ -6,7 +6,8 @@ import (
 	"path/filepath"
 )
 
-const ApkFileName = "app-release.apk"
+// ApkFileName 公开下载文件名（二维码 URL 路径与 Content-Disposition 使用此名）
+const ApkFileName = "photomate.apk"
 
 // InstallInfo 手机端 APK 安装引导信息
 type InstallInfo struct {
@@ -22,7 +23,7 @@ type InstallInfo struct {
 	Reason        string // missing, read_error, ok
 }
 
-// ResolveApkPath 查找 app-release.apk
+// ResolveApkPath 查找安装包（优先 photomate.apk，兼容旧名 app-release.apk）
 func ResolveApkPath() string {
 	exe, err := os.Executable()
 	if err != nil {
@@ -31,6 +32,7 @@ func ResolveApkPath() string {
 	dir := filepath.Dir(exe)
 	candidates := []string{
 		filepath.Join(dir, ApkFileName),
+		filepath.Join(dir, "app-release.apk"),
 	}
 	for _, p := range candidates {
 		if st, err := os.Stat(p); err == nil && !st.IsDir() {
@@ -79,6 +81,7 @@ func BuildInstallInfo(localIP string, port int) InstallInfo {
 			Message:   "无法读取安装包文件",
 		}
 	}
+	// 二维码始终指向 /photomate.apk（与 HTTP 路由一致）
 	url := fmt.Sprintf("http://%s:%d/%s", localIP, port, ApkFileName)
 	return InstallInfo{
 		Available:     true,
@@ -90,7 +93,7 @@ func BuildInstallInfo(localIP string, port int) InstallInfo {
 		FileSizeLabel: formatSize(st.Size()),
 		LocalIP:       localIP,
 		Port:          port,
-		Message:       "请使用安卓手机扫描下方二维码下载并安装影伴 App",
+		Message:       "请使用安卓手机扫描下方二维码下载并安装 photomate",
 	}
 }
 

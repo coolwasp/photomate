@@ -82,10 +82,10 @@ if (-not $SkipMobile) {
             Write-Host "  [OK] mobile\build\app\outputs\flutter-apk\app-release.apk" -ForegroundColor Green
             if (-not $SkipDesktop -and -not $Electron) {
                 $apk = "$Root\mobile\build\app\outputs\flutter-apk\app-release.apk"
-                $dest = "$Root\desktop-go\app-release.apk"
+                $dest = "$Root\desktop-go\photomate.apk"
                 if (Test-Path $apk) {
                     Copy-Item $apk $dest -Force
-                    Write-Host "  [OK] APK copied to desktop-go\" -ForegroundColor Green
+                    Write-Host "  [OK] APK copied to desktop-go\photomate.apk" -ForegroundColor Green
                 }
             }
         } else {
@@ -108,5 +108,5 @@ if ($Electron) {
 } else {
     Write-Host "  PC:  desktop-go\PhotoMate.exe" -ForegroundColor Gray
 }
-Write-Host "  APK: mobile\build\app\outputs\flutter-apk\app-release.apk" -ForegroundColor Gray
+Write-Host "  APK: desktop-go\photomate.apk (from flutter app-release.apk)" -ForegroundColor Gray
 Write-Host ""

@@ -95,3 +95,5 @@ flutter build apk --release
 ## 许可证
 
 本项目采用 [MIT License](LICENSE)。
+MIT 协议仅适用于源代码。coolwasp 标识、影伴 / PhotoMate 标识、项目名称属于商标，不受 MIT 协议许可。
+未经书面许可不得使用这些商标。

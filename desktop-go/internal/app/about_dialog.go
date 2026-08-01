@@ -23,11 +23,10 @@ const (
 )
 
 func (a *Application) showAboutMenuDialog() {
-	photomateBtn := widget.NewButton(i18n.T("settings.about_photomate"), func() {
+	photomateBtn := NewPrimaryFancyButton(i18n.T("settings.about_photomate"), func() {
 		a.showAboutPhotoMateDialog()
 	})
-	photomateBtn.Importance = widget.HighImportance
-	authorBtn := widget.NewButton(i18n.T("settings.about_author"), func() {
+	authorBtn := NewFancyButton(i18n.T("settings.about_author"), func() {
 		a.showAboutAuthorDialog()
 	})
 	body := container.NewVBox(
@@ -58,7 +57,7 @@ func (a *Application) showAboutPhotoMateDialog() {
 	ossHint := widget.NewLabel(i18n.T("about.oss_summary"))
 	ossHint.Wrapping = fyne.TextWrapWord
 
-	checkUpdateBtn := widget.NewButton(i18n.T("settings.check_update"), func() {
+	checkUpdateBtn := NewPrimaryFancyButton(i18n.T("settings.check_update"), func() {
 		_ = a.openURL(aboutGitHubOrg)
 		dialog.ShowInformation(
 			i18n.T("settings.check_update"),
@@ -66,7 +65,7 @@ func (a *Application) showAboutPhotoMateDialog() {
 			a.window,
 		)
 	})
-	ossBtn := widget.NewButton(i18n.T("settings.oss_licenses"), func() {
+	ossBtn := NewFancyButton(i18n.T("settings.oss_licenses"), func() {
 		a.showOpenSourceDialog()
 	})
 
@@ -93,16 +92,16 @@ func (a *Application) showAboutAuthorDialog() {
 	bodyText := widget.NewLabel(i18n.T("about.author_body"))
 	bodyText.Wrapping = fyne.TextWrapWord
 
-	githubBtn := widget.NewButton(
-		fmt.Sprintf("%s\n%s", i18n.T("about.github_org"), aboutGitHubOrg),
+	githubBtn := NewFancyButton(
+		fmt.Sprintf("%s · %s", i18n.T("about.github_org"), aboutGitHubOrg),
 		func() { _ = a.openURL(aboutGitHubOrg) },
 	)
-	homeBtn := widget.NewButton(
-		fmt.Sprintf("%s\n%s", i18n.T("about.homepage"), aboutHomepage),
+	homeBtn := NewFancyButton(
+		fmt.Sprintf("%s · %s", i18n.T("about.homepage"), aboutHomepage),
 		func() { _ = a.openURL(aboutHomepage) },
 	)
-	mailBtn := widget.NewButton(
-		fmt.Sprintf("%s\n%s", i18n.T("about.contact"), aboutEmail),
+	mailBtn := NewFancyButton(
+		fmt.Sprintf("%s · %s", i18n.T("about.contact"), aboutEmail),
 		func() {
 			if err := a.openURL("mailto:" + aboutEmail); err != nil {
 				_ = a.openURL(aboutHomepage)

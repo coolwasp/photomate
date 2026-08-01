@@ -55,7 +55,7 @@ cd ..
 
 产物：`desktop-go/PhotoMate.exe`
 
-将 `app-release.apk` 放在 exe 同目录，即可使用「安装手机端 App」二维码下载。
+将 `photomate.apk` 放在 exe 同目录，即可使用「安装手机端 App」二维码下载（地址形如 `http://电脑IP:52891/photomate.apk`）。
 
 ### 使用步骤
 

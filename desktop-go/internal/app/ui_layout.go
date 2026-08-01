@@ -40,38 +40,12 @@ func sectionCard(title string, body fyne.CanvasObject, compact bool) *widget.Car
 	return widget.NewCard(title, "", container.NewPadded(body))
 }
 
-func styledButtons(buttons ...*widget.Button) {
-	for _, b := range buttons {
-		b.Importance = widget.MediumImportance
-	}
-}
-
 // 传输区：按钮自然宽度，靠右排列
-func buttonRowRight(buttons ...*widget.Button) fyne.CanvasObject {
+func buttonRowRight(buttons ...fyne.CanvasObject) fyne.CanvasObject {
 	if len(buttons) == 0 {
 		return container.NewHBox()
 	}
-	styledButtons(buttons...)
-	return container.NewBorder(nil, nil, nil, container.NewHBox(objectsFromButtons(buttons)...), nil)
-}
-
-func objectsFromButtons(buttons []*widget.Button) []fyne.CanvasObject {
-	out := make([]fyne.CanvasObject, len(buttons))
-	for i, b := range buttons {
-		out[i] = b
-	}
-	return out
-}
-
-// 底部：按钮与语言选择同一行居中，宽度随文字
-func footerActionRow(installBtn, logBtn, aboutBtn *widget.Button, langSelect *widget.Select, refs *uiRefs) fyne.CanvasObject {
-	installBtn.Importance = widget.HighImportance
-	logBtn.Importance = widget.MediumImportance
-	aboutBtn.Importance = widget.MediumImportance
-	refs.langLabel = widget.NewLabel(i18n.T("label.language"))
-	return container.NewCenter(container.NewHBox(
-		installBtn, logBtn, aboutBtn, refs.langLabel, langSelect,
-	))
+	return container.NewBorder(nil, nil, nil, container.NewHBox(buttons...), nil)
 }
 
 func buildHeader(refs *uiRefs) fyne.CanvasObject {
@@ -116,16 +90,13 @@ func buildMainBody(separator fyne.CanvasObject, transferCard, archiveCard fyne.C
 	return container.NewBorder(nil, layout.NewSpacer(), nil, nil, content)
 }
 
-func buildFooter(installBtn, logBtn, aboutBtn *widget.Button, langSelect *widget.Select, refs *uiRefs, compact bool) fyne.CanvasObject {
-	actions := footerActionRow(installBtn, logBtn, aboutBtn, langSelect, refs)
-
+func buildFooter(refs *uiRefs, compact bool) fyne.CanvasObject {
 	refs.footerCopyright = centeredLabel(i18n.T("footer.copyright"), false)
 	refs.footerContact = centeredLabel(i18n.T("footer.contact"), false)
 	refs.footerTagline = centeredLabel(i18n.T("footer.tagline"), false)
 
 	items := []fyne.CanvasObject{
 		widget.NewSeparator(),
-		actions,
 		refs.footerCopyright,
 		refs.footerContact,
 	}
@@ -157,4 +128,3 @@ func archiveSection(
 	body := container.NewBorder(nil, nil, nil, actions, info)
 	return sectionCard(title, body, compact)
 }
-
